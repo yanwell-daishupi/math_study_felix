@@ -1,0 +1,58 @@
+import { BookMeta } from '../types/curriculum';
+
+export const BOOKS: BookMeta[] = [
+  {
+    id: '7a',
+    title: '七年级上册',
+    shortTitle: '七上',
+    grade: '七年级',
+    subtitle: '从算术迈向代数与几何入门',
+    accentColor: '#2563eb',
+    bgLight: '#eff6ff',
+  },
+  {
+    id: '7b',
+    title: '七年级下册',
+    shortTitle: '七下',
+    grade: '七年级',
+    subtitle: '平行线推演、实数扩充与方程不等式',
+    accentColor: '#0284c7',
+    bgLight: '#f0f9ff',
+  },
+  {
+    id: '8a',
+    title: '八年级上册',
+    shortTitle: '八上',
+    grade: '八年级',
+    subtitle: '全等与轴对称、整式乘除与分式',
+    accentColor: '#7c3aed',
+    bgLight: '#f5f3ff',
+  },
+  {
+    id: '8b',
+    title: '八年级下册',
+    shortTitle: '八下',
+    grade: '八年级',
+    subtitle: '勾股定理、特殊四边形与一次函数',
+    accentColor: '#059669',
+    bgLight: '#ecfdf5',
+  },
+  {
+    id: '9a',
+    title: '九年级上册',
+    shortTitle: '九上',
+    grade: '九年级',
+    subtitle: '一元二次方程、二次函数与圆核心攻坚',
+    accentColor: '#d97706',
+    bgLight: '#fffbeb',
+  },
+  {
+    id: '9b',
+    title: '九年级下册',
+    shortTitle: '九下',
+    grade: '九年级',
+    subtitle: '反比例函数、相似三角形与锐角三角函数',
+    accentColor: '#e11d48',
+    bgLight: '#fff1f2',
+  },
+];

@@ -1,0 +1,25 @@
+{
+  "name": "数理图鉴 · 人教版初中数学可视化精讲",
+  "short_name": "数理图鉴",
+  "description": "人教版初中数学全六册可视化交互精讲、高频易错避坑指南与分册诊断测验",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f8fc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
