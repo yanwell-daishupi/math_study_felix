@@ -1,0 +1,225 @@
+# 第 7 章：平面直角坐标系（7b）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch07
+bookId: 7b
+chapterTitle: 平面直角坐标系
+questions:
+  - id: q_ch07_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 象限与到坐标轴距离
+    source: 数理图鉴精选
+    legacyId: ch07-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 点 $P$ 在第二象限，且到 $x$ 轴距离为 $3$，到 $y$ 轴距离为 $5$，则 $P$ 的坐标是（  ）
+    options:
+      - key: A
+        content: $(-3, 5)$
+      - key: B
+        content: $(-5, 3)$
+      - key: C
+        content: $(5, -3)$
+      - key: D
+        content: $(3, -5)$
+    answer: B
+    explanation: 第二象限 $x < 0, y > 0$；到 $y$ 轴距离看 $|x| = 5 \Rightarrow x = -5$，到 $x$ 轴距离看 $|y| = 3 \Rightarrow y = 3$。
+  - id: q_ch07_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 坐标平移规律
+    source: 数理图鉴精选
+    legacyId: ch07-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 将点 $A(-2, 3)$ 先向右平移 $4$ 个单位，再向下平移 $5$ 个单位得到点 $B$，则 $B$ 在（  ）
+    options:
+      - key: A
+        content: 第一象限
+      - key: B
+        content: 第二象限
+      - key: C
+        content: 第三象限
+      - key: D
+        content: 第四象限
+    answer: D
+    explanation: $B(-2 + 4, 3 - 5) = (2, -2)$，横正纵负，位于第四象限。
+  - id: q_ch07_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 平行于坐标轴的直线
+    source: 数理图鉴精选
+    legacyId: ch07-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知点 $A(m, 3)$ 与 $B(-2, n)$ 的连线平行于 $y$ 轴，且 $AB = 5$，则 $m + n$ 的值为（  ）
+    options:
+      - key: A
+        content: $6$
+      - key: B
+        content: $-4$
+      - key: C
+        content: $6$ 或 $-4$
+      - key: D
+        content: $8$ 或 $-2$
+    answer: C
+    explanation: 平行于 $y$ 轴说明横坐标相同，故 $m = -2$；又 $|n - 3| = 5$ 得 $n = 8$ 或 $-2$，故 $m + n = 6$ 或 $-4$。
+  - id: q_ch07_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 角平分线上的点
+    source: 数理图鉴精选
+    legacyId: ch07-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知点 $P(2a - 3, a + 6)$ 到两坐标轴的距离相等，则点 $P$ 的坐标为（  ）
+    options:
+      - key: A
+        content: $(15, 15)$
+      - key: B
+        content: $(-5, 5)$
+      - key: C
+        content: $(15, 15)$ 或 $(-5, 5)$
+      - key: D
+        content: $(3, 3)$ 或 $(-1, 1)$
+    answer: C
+    explanation: 到两轴距离相等即 $|2a - 3| = |a + 6|$：① $2a - 3 = a + 6 \Rightarrow a = 9$ 得 $(15, 15)$；② $2a - 3 = -(a + 6)
+      \Rightarrow a = -1$ 得 $(-5, 5)$。
+  - id: q_ch07_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 坐标系割补求面积
+    source: 数理图鉴精选
+    legacyId: ch07-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在平面直角坐标系中，$A(0, 2), B(4, 0), C(3, 4)$，则 $\triangle ABC$ 的面积为（  ）
+    options:
+      - key: A
+        content: $6$
+      - key: B
+        content: $7$
+      - key: C
+        content: $8$
+      - key: D
+        content: $9$
+    answer: B
+    explanation: 用外接矩形 $(4 \times 4 = 16)$ 减去三个直角三角形：$\frac{1}{2}(4\times 2) + \frac{1}{2}(3\times 2) + \frac{1}{2}(1\times
+      4) = 4 + 3 + 2 = 9$，故面积 $= 16 - 9 = 7$。
+  - id: q_ch07_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 坐标系规律探究
+    source: 数理图鉴精选
+    legacyId: ch07-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 动点 $P$ 从 $(0, 0)$ 出发按 $(0,0)\to(1,0)\to(1,1)\to(2,1)\to(2,2)\to(3,2)\dots$ 每次移动 $1$ 个单位，第 $2025$ 次移动后点 $P$ 的坐标是（  ）
+    options:
+      - key: A
+        content: $(1012, 1012)$
+      - key: B
+        content: $(1013, 1012)$
+      - key: C
+        content: $(1012, 1013)$
+      - key: D
+        content: $(1013, 1013)$
+    answer: B
+    explanation: 每 $2$ 步横纵坐标各加 $1$，第 $2024$ 步到达 $(1012, 1012)$，第 $2025$ 步向右走 $1$ 格到 $(1013, 1012)$。
+  - id: q_ch07_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 坐标系象限求参
+    source: 数理图鉴分册验收
+    legacyId: 7b-06
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若点 $M(2m - 4, m + 1)$ 在第四象限，则 $m$ 的取值范围是（  ）
+    options:
+      - key: A
+        content: $m > 2$
+      - key: B
+        content: $m < -1$
+      - key: C
+        content: $-1 < m < 2$
+      - key: D
+        content: 无解
+    answer: D
+    explanation: 第四象限需 $2m - 4 > 0$（即 $m > 2$）且 $m + 1 < 0$（即 $m < -1$），无公共解，故点 $M$ 不可能在第四象限！
+  - id: q_ch07_0008
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 平移求顶点坐标
+    source: 数理图鉴分册验收
+    legacyId: 7b-07
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 线段 $AB$ 经平移得 $A'B'$，已知 $A(-1, 4) \to A'(2, 1)$，若 $B(-4, -1)$，则 $B'$ 的坐标是（  ）
+    options:
+      - key: A
+        content: $(-1, -4)$
+      - key: B
+        content: $(-7, 2)$
+      - key: C
+        content: $(-1, 2)$
+      - key: D
+        content: $(1, -4)$
+    answer: A
+    explanation: 平移规律为向右 $3$、向下 $3$，故 $B'(-4 + 3, -1 - 3) = (-1, -4)$。
+  - id: q_ch07_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 坐标轴动点定面积双解
+    source: 数理图鉴分册验收
+    legacyId: 7b-08
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知 $A(-2, 0), B(4, 0)$，点 $C$ 在 $y$ 轴上且 $S_{\triangle ABC} = 12$，则点 $C$ 的坐标是（  ）
+    options:
+      - key: A
+        content: $(0, 4)$
+      - key: B
+        content: $(0, -4)$
+      - key: C
+        content: $(0, 4)$ 或 $(0, -4)$
+      - key: D
+        content: $(0, 2)$ 或 $(0, -2)$
+    answer: C
+    explanation: 底 $AB = 6$，由 $\frac{1}{2} \times 6 \times |y_C| = 12$ 得 $|y_C| = 4$，故 $C(0, 4)$ 或 $(0, -4)$！

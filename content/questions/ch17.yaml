@@ -1,0 +1,225 @@
+# 第 17 章：勾股定理（8b）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch17
+bookId: 8b
+chapterTitle: 勾股定理
+questions:
+  - id: q_ch17_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 直角三角形两边分类
+    source: 数理图鉴精选
+    legacyId: ch17-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若直角三角形的两边长分别为 $6$ 和 $8$，则第三边长为（  ）
+    options:
+      - key: A
+        content: $10$
+      - key: B
+        content: $2\sqrt{7}$
+      - key: C
+        content: $10$ 或 $2\sqrt{7}$
+      - key: D
+        content: $14$
+    answer: C
+    explanation: $8$ 为直角边时斜边为 $10$；$8$ 为斜边时另一直角边为 $\sqrt{64 - 36} = 2\sqrt{7}$。
+  - id: q_ch17_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 斜边上的高
+    source: 数理图鉴精选
+    legacyId: ch17-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\text{Rt}\triangle ABC$ 中，两直角边分别为 $5$ 和 $12$，则斜边上的高为（  ）
+    options:
+      - key: A
+        content: $6$
+      - key: B
+        content: $\frac{60}{13}$
+      - key: C
+        content: $\frac{30}{13}$
+      - key: D
+        content: $6.5$
+    answer: B
+    explanation: 斜边 $= 13$，由等面积法 $h = \frac{5 \times 12}{13} = \frac{60}{13}$。
+  - id: q_ch17_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 勾股逆定理判形状
+    source: 数理图鉴精选
+    legacyId: ch17-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 三角形的三边满足 $(a + b)^2 = c^2 + 2ab$，则这个三角形一定是（  ）
+    options:
+      - key: A
+        content: 等腰三角形
+      - key: B
+        content: 锐角三角形
+      - key: C
+        content: 直角三角形
+      - key: D
+        content: 钝角三角形
+    answer: C
+    explanation: 展开化简得 $a^2 + b^2 = c^2$，由勾股定理逆定理知必为直角三角形。
+  - id: q_ch17_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 矩形折叠勾股方程
+    source: 数理图鉴精选
+    legacyId: ch17-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 把长 $8$、宽 $6$ 的长方形纸片 $ABCD$ 折叠，使点 $B$ 与对角点 $D$ 重合，折痕为 $EF$（$E$ 在 $AB$ 上），则 $AE$ 的长为（  ）
+    options:
+      - key: A
+        content: $1.5$
+      - key: B
+        content: $1.75$
+      - key: C
+        content: $2$
+      - key: D
+        content: $2.25$
+    answer: B
+    explanation: 设 $AE = x$，则 $DE = BE = 8 - x$。在 $\text{Rt}\triangle ADE$ 中 $x^2 + 6^2 = (8 - x)^2 \Rightarrow 36 = 64 -
+      16x \Rightarrow x = \frac{28}{16} = 1.75$！
+  - id: q_ch17_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 圆柱侧面最短路径
+    source: 数理图鉴精选
+    legacyId: ch17-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 一个无盖圆柱形杯子，底面周长为 $12\text{ cm}$，高为 $8\text{ cm}$，蚂蚁从外壁底端 $A$ 爬到对面顶端 $B$ 的最短路径长是（  ）
+    options:
+      - key: A
+        content: $10\text{ cm}$
+      - key: B
+        content: $14\text{ cm}$
+      - key: C
+        content: $\sqrt{208}\text{ cm}$
+      - key: D
+        content: $12\text{ cm}$
+    answer: A
+    explanation: 侧面展开后，$A$ 到对面 $B$ 的水平距离是半个底面周长 $6\text{ cm}$，竖直高 $8\text{ cm}$，故最短距离 $= \sqrt{6^2 + 8^2} = 10\text{ cm}$！
+  - id: q_ch17_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 钝角三角形作高分类
+    source: 数理图鉴精选
+    legacyId: ch17-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，$AB = 15, AC = 13$，高 $AD = 12$，则底边 $BC$ 的长为（  ）
+    options:
+      - key: A
+        content: $14$
+      - key: B
+        content: $4$
+      - key: C
+        content: $14$ 或 $4$
+      - key: D
+        content: $14$ 或 $9$
+    answer: C
+    explanation: 由勾股定理 $BD = 9, CD = 5$。高在内部时 $BC = 9 + 5 = 14$；高在外部（钝角）时 $BC = 9 - 5 = 4$！
+  - id: q_ch17_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 勾股树面积和
+    source: 数理图鉴分册验收
+    legacyId: 8b-04
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 以直角三角形三边向外各作半圆，若两直角边上的半圆面积分别为 $4\pi$ 和 $9\pi$，则斜边上的半圆面积为（  ）
+    options:
+      - key: A
+        content: $5\pi$
+      - key: B
+        content: $13\pi$
+      - key: C
+        content: $25\pi$
+      - key: D
+        content: $6.5\pi$
+    answer: B
+    explanation: 由勾股定理，向外作相似图形（正方形/半圆/等边三角形）都满足 $S_1 + S_2 = S_3 = 4\pi + 9\pi = 13\pi$！
+  - id: q_ch17_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 构形求根式最小值
+    source: 数理图鉴分册验收
+    legacyId: 8b-05
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 代数式 $\sqrt{x^2 + 4} + \sqrt{(6 - x)^2 + 9}$ 的最小值是（  ）
+    options:
+      - key: A
+        content: $5$
+      - key: B
+        content: $\sqrt{61}$
+      - key: C
+        content: $\sqrt{37}$
+      - key: D
+        content: $7$
+    answer: B
+    explanation: 数形结合！看作 $x$ 轴上动点 $(x, 0)$ 到 $(0, 2)$ 与 $(6, -3)$ 的距离和，最小值为两定点距离 $= \sqrt{6^2 + (2 + 3)^2} = \sqrt{61}$！
+  - id: q_ch17_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 勾股逆定理求四边形面积
+    source: 数理图鉴分册验收
+    legacyId: 8b-06
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 四边形 $ABCD$ 中，$\angle B = 90^\circ, AB = 3, BC = 4, CD = 12, AD = 13$，则四边形 $ABCD$ 的面积为（  ）
+    options:
+      - key: A
+        content: $30$
+      - key: B
+        content: $36$
+      - key: C
+        content: $42$
+      - key: D
+        content: $24$
+    answer: B
+    explanation: 连 $AC = 5$，由 $5^2 + 12^2 = 13^2$ 知 $\angle ACD = 90^\circ$，总面积 $= \frac{1}{2}(3\times 4) +
+      \frac{1}{2}(5\times 12) = 6 + 30 = 36$！

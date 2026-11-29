@@ -1,0 +1,199 @@
+# 第 10 章：数据的收集、整理与描述（7b）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch10
+bookId: 7b
+chapterTitle: 数据的收集、整理与描述
+questions:
+  - id: q_ch10_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 扇形圆心角
+    source: 数理图鉴精选
+    legacyId: ch10-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在扇形统计图中，若某组人数占总人数的 $25\%$，则该部分对应扇形的圆心角为（  ）
+    options:
+      - key: A
+        content: $25^\circ$
+      - key: B
+        content: $45^\circ$
+      - key: C
+        content: $90^\circ$
+      - key: D
+        content: $100^\circ$
+    answer: C
+    explanation: 圆心角 $= 360^\circ \times 25\% = 90^\circ$。
+  - id: q_ch10_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 样本容量辨析
+    source: 数理图鉴精选
+    legacyId: ch10-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 为了解某校 $2000$ 名学生的视力情况，从中随机抽取 $150$ 名学生测量视力，则下列说法正确的是（  ）
+    options:
+      - key: A
+        content: 总体是 $2000$ 名学生
+      - key: B
+        content: 样本容量是 $150$ 名学生
+      - key: C
+        content: 样本容量是 $150$
+      - key: D
+        content: 个体是每名学生
+    answer: C
+    explanation: 总体与个体考察的是“视力情况”而非学生本身；样本容量是纯数字 $150$，不带单位！
+  - id: q_ch10_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 直方图分组数
+    source: 数理图鉴精选
+    legacyId: ch10-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 一组数据的最大值是 $98$，最小值是 $52$，若取组距为 $6$，则应将这组数据分成（  ）
+    options:
+      - key: A
+        content: $7$ 组
+      - key: B
+        content: $8$ 组
+      - key: C
+        content: $9$ 组
+      - key: D
+        content: $6$ 组
+    answer: B
+    explanation: 极差 $= 98 - 52 = 46$，$46 \div 6 = 7.67$，进一取整应分 $8$ 组。
+  - id: q_ch10_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 双图联立求总数
+    source: 数理图鉴精选
+    legacyId: ch10-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在某校社团调查中，篮球组有 $45$ 人且在扇形图中对应圆心角为 $108^\circ$，足球组占总人数的 $20\%$，则足球组人数为（  ）
+    options:
+      - key: A
+        content: $25$ 人
+      - key: B
+        content: $30$ 人
+      - key: C
+        content: $36$ 人
+      - key: D
+        content: $40$ 人
+    answer: B
+    explanation: 篮球组占比 $= \frac{108^\circ}{360^\circ} = 30\%$，总人数 $= 45 \div 30\% = 150$ 人，足球组 $= 150 \times 20\% = 30$ 人。
+  - id: q_ch10_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 用样本估计总体
+    source: 数理图鉴精选
+    legacyId: ch10-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 鱼塘放养草鱼若干条，先捞出 $200$ 条做标记放回；充分混合后再捞出 $100$ 条，发现带标记的有 $4$ 条，估计鱼塘共有草鱼约（  ）
+    options:
+      - key: A
+        content: $4000$ 条
+      - key: B
+        content: $5000$ 条
+      - key: C
+        content: $6000$ 条
+      - key: D
+        content: $8000$ 条
+    answer: B
+    explanation: 设总数 $N$，由标记频率估计总体比例：$\frac{200}{N} \approx \frac{4}{100}$，解得 $N \approx 5000$ 条。
+  - id: q_ch10_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 直方图频数与频率
+    source: 数理图鉴精选
+    legacyId: ch10-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 将 $50$ 个数据分成 $5$ 组，前 $4$ 组的频率之和为 $0.82$，第 $3$ 组与第 $5$ 组的频数之和为 $21$，则第 $3$ 组的频率是（  ）
+    options:
+      - key: A
+        content: $0.18$
+      - key: B
+        content: $0.24$
+      - key: C
+        content: $0.30$
+      - key: D
+        content: $0.42$
+    answer: B
+    explanation: 第 $5$ 组频率 $= 1 - 0.82 = 0.18$，其频数 $= 50 \times 0.18 = 9$；故第 $3$ 组频数 $= 21 - 9 = 12$，频率 $= \frac{12}{50} = 0.24$。
+  - id: q_ch10_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 调查方式与抽样代表性
+    source: 数理图鉴分册验收
+    legacyId: 7b-14
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 下列调查中，最适合采用**全面调查（普查）**方式的是（  ）
+    options:
+      - key: A
+        content: 调查全国中学生的睡眠时间
+      - key: B
+        content: 检测某批次 LED 灯泡的使用寿命
+      - key: C
+        content: 审查载人飞船发射前的每一个核心零部件
+      - key: D
+        content: 调查长江流域的鱼类数量
+    answer: C
+    explanation: 航天核心零部件事关重大且数量有限、无破坏性，必须全面调查；其余均为范围过大或具破坏性，需抽样调查。
+  - id: q_ch10_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 直方图与扇形图综合
+    source: 数理图鉴分册验收
+    legacyId: 7b-15
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 某校抽查 $200$ 名学生每日阅读时间，频数直方图中“$60$ 分钟以上”组频数为 $50$，若全校有 $1800$ 名学生，估计全校每日阅读超 $60$ 分钟的人数及扇形图中对应圆心角分别是（  ）
+    options:
+      - key: A
+        content: $450$ 人，$90^\circ$
+      - key: B
+        content: $450$ 人，$72^\circ$
+      - key: C
+        content: $360$ 人，$90^\circ$
+      - key: D
+        content: $500$ 人，$100^\circ$
+    answer: A
+    explanation: 占比 $= \frac{50}{200} = 25\%$，估计人数 $= 1800 \times 25\% = 450$ 人，扇形圆心角 $= 360^\circ \times 25\% = 90^\circ$。

@@ -1,0 +1,230 @@
+# 第 5 章：相交线与平行线（7b）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch05
+bookId: 7b
+chapterTitle: 相交线与平行线
+questions:
+  - id: q_ch05_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 同旁内角计算
+    source: 数理图鉴精选
+    legacyId: ch05-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若两条平行线被第三条直线所截，一对同旁内角的度数比为 $2:3$，则较小的角为（  ）
+    options:
+      - key: A
+        content: $36^\circ$
+      - key: B
+        content: $72^\circ$
+      - key: C
+        content: $108^\circ$
+      - key: D
+        content: $90^\circ$
+    answer: B
+    explanation: 两直线平行，同旁内角互补，故较小角为 $180^\circ \times \frac{2}{5} = 72^\circ$。
+  - id: q_ch05_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 平行公理推论辨析
+    source: 数理图鉴精选
+    legacyId: ch05-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在同一平面内，下列说法**错误**的是（  ）
+    options:
+      - key: A
+        content: 垂直于同一直线的两条直线互相平行
+      - key: B
+        content: 平行于同一直线的两条直线互相平行
+      - key: C
+        content: 过一点有且只有一条直线与已知直线平行
+      - key: D
+        content: 过一点有且只有一条直线与已知直线垂直
+    answer: C
+    explanation: 平行公理必须是“过直线**外**一点”！若点在直线上则无法作平行线。
+  - id: q_ch05_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 纸条折叠与平行
+    source: 数理图鉴精选
+    legacyId: ch05-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 将一条长方形纸带沿折痕 $EF$ 折叠，若折痕与边缘所成的锐角 $\angle 1 = 52^\circ$，则折叠后重合边缘的夹角为（  ）
+    options:
+      - key: A
+        content: $52^\circ$
+      - key: B
+        content: $76^\circ$
+      - key: C
+        content: $104^\circ$
+      - key: D
+        content: $64^\circ$
+    answer: B
+    explanation: 利用平行内错角与折叠角相等，得平角被分成两个 $52^\circ$ 和所求角，故所求角 $= 180^\circ - 2 \times 52^\circ = 76^\circ$。
+  - id: q_ch05_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 平行线“猪蹄模型”
+    source: 数理图鉴精选
+    legacyId: ch05-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知 $AB \parallel CD$，点 $E$ 在两平行线之间，若 $\angle ABE = 35^\circ$，$\angle CDE = 48^\circ$，则 $\angle BED$ 的度数为（  ）
+    options:
+      - key: A
+        content: $83^\circ$
+      - key: B
+        content: $97^\circ$
+      - key: C
+        content: $13^\circ$
+      - key: D
+        content: $132^\circ$
+    answer: A
+    explanation: 过拐点 $E$ 作 $EF \parallel AB \parallel CD$，由内错角相等得 $\angle BED = \angle ABE + \angle CDE = 35^\circ +
+      48^\circ = 83^\circ$。
+  - id: q_ch05_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 两边分别平行的角
+    source: 数理图鉴精选
+    legacyId: ch05-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 如果两个角的两边分别平行，且其中一个角比另一个角的 $2$ 倍少 $30^\circ$，则这两个角的度数分别是（  ）
+    options:
+      - key: A
+        content: $30^\circ, 30^\circ$
+      - key: B
+        content: $70^\circ, 110^\circ$
+      - key: C
+        content: $30^\circ, 30^\circ$ 或 $70^\circ, 110^\circ$
+      - key: D
+        content: $50^\circ, 130^\circ$
+    answer: C
+    explanation: 两边分别平行的两角**相等或互补**！若相等：$x = 2x - 30 \Rightarrow x = 30^\circ$；若互补：$x + (2x - 30) = 180 \Rightarrow x =
+      70^\circ$，另一角 $110^\circ$。
+  - id: q_ch05_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 平行线“铅笔模型”
+    source: 数理图鉴精选
+    legacyId: ch05-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若 $AB \parallel CD$，点 $P$ 在平行线间且位于 $B, D$ 同侧形成凹五边形 $ABPD C$，已知 $\angle B = 125^\circ, \angle D = 135^\circ$，则
+      $\angle BPD =$（  ）
+    options:
+      - key: A
+        content: $80^\circ$
+      - key: B
+        content: $100^\circ$
+      - key: C
+        content: $110^\circ$
+      - key: D
+        content: $95^\circ$
+    answer: B
+    explanation: 过 $P$ 作平行线得两对同旁内角，铅笔模型公式 $\angle B + \angle P + \angle D = 360^\circ$，故 $\angle P = 360^\circ - 125^\circ -
+      135^\circ = 100^\circ$。
+  - id: q_ch05_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 平行线性质与判定
+    source: 数理图鉴分册验收
+    legacyId: 7b-01
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 如图，若 $AB \parallel CD$，$\angle A = 115^\circ$，$\angle E = 25^\circ$（点 $E$ 在两线外侧构成折线），通过过拐点作平行线可求得 $\angle C$
+      的锐角值为（  ）
+    options:
+      - key: A
+        content: $40^\circ$
+      - key: B
+        content: $50^\circ$
+      - key: C
+        content: $65^\circ$
+      - key: D
+        content: $90^\circ$
+    answer: A
+    explanation: 过 $E$ 作 $EF \parallel AB \parallel CD$，同旁内角得 $\angle AEF = 180^\circ - 115^\circ = 65^\circ$，故 $\angle C =
+      \angle CEF = 65^\circ - 25^\circ = 40^\circ$。
+  - id: q_ch05_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 角平分线+平行线
+    source: 数理图鉴分册验收
+    legacyId: 7b-02
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 两条平行线被第三条直线所截，一对**同旁内角**的角平分线的位置关系是（  ）
+    options:
+      - key: A
+        content: 互相平行
+      - key: B
+        content: 互相垂直
+      - key: C
+        content: 相交但不垂直
+      - key: D
+        content: 重合
+    answer: B
+    explanation: 同旁内角之和为 $180^\circ$，两角平分线分得两角之和为 $90^\circ$，故三角形第三角必为 $90^\circ$，两平分线互相垂直！
+  - id: q_ch05_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 平移求不规则面积
+    source: 数理图鉴分册验收
+    legacyId: 7b-03
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 将直角 $\triangle ABC$ 沿 $BC$ 方向平移 $4\text{ cm}$ 得到 $\triangle DEF$，已知 $AB = 8\text{ cm}$，阴影梯形（未重叠部分）上底交点处高为 $5\text{
+      cm}$，则阴影部分面积为（  ）
+    options:
+      - key: A
+        content: $20\text{ cm}^2$
+      - key: B
+        content: $26\text{ cm}^2$
+      - key: C
+        content: $32\text{ cm}^2$
+      - key: D
+        content: $16\text{ cm}^2$
+    answer: B
+    explanation: 平移前后面积相等，故原三角形右侧梯形面积 $=$ 左侧梯形面积 $= \frac{(5 + 8) \times 4}{2} = 26\text{ cm}^2$！

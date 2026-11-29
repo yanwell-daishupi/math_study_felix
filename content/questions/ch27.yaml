@@ -1,0 +1,229 @@
+# 第 27 章：相似（9b）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch27
+bookId: 9b
+chapterTitle: 相似
+questions:
+  - id: q_ch27_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - A字型面积比梯形
+    source: 数理图鉴精选
+    legacyId: ch27-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: "在 $\\triangle ABC$ 中，$DE \\parallel BC$ 且 $\\frac{AD}{DB} = \\frac{1}{2}$，则 $S_{\\triangle ADE} :
+      S_{\\text{四边形}DBCE} =$（  ）"
+    options:
+      - key: A
+        content: $1:4$
+      - key: B
+        content: $1:8$
+      - key: C
+        content: $1:9$
+      - key: D
+        content: $1:3$
+    answer: B
+    explanation: 相似比 $\frac{AD}{AB} = \frac{1}{3}$，面积比 $= 1:9$，故与下方梯形面积比为 $1:(9-1) = 1:8$！
+  - id: q_ch27_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 位似坐标双解
+    source: 数理图鉴精选
+    legacyId: ch27-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 以原点为位似中心，将点 $A(2, -3)$ 按相似比 $2$ 放大，则对应点 $A'$ 的坐标是（  ）
+    options:
+      - key: A
+        content: $(4, -6)$
+      - key: B
+        content: $(-4, 6)$
+      - key: C
+        content: $(4, -6)$ 或 $(-4, 6)$
+      - key: D
+        content: $(1, -1.5)$
+    answer: C
+    explanation: 未指明同侧还是异侧时，位似对应点为 $(kx, ky)$ 或 $(-kx, -ky)$，即 $(4, -6)$ 或 $(-4, 6)$！
+  - id: q_ch27_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 母子相似射影定理
+    source: 数理图鉴精选
+    legacyId: ch27-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\text{Rt}\triangle ABC$ 中，$\angle ACB = 90^\circ$，$CD \perp AB$ 于 $D$。若 $AD = 2, BD = 8$，则 $CD$ 的长为（  ）
+    options:
+      - key: A
+        content: $4$
+      - key: B
+        content: $5$
+      - key: C
+        content: $2\sqrt{5}$
+      - key: D
+        content: $16$
+    answer: A
+    explanation: 由 $\triangle ACD \sim \triangle CBD$ 得 $CD^2 = AD \cdot BD = 2 \times 8 = 16$，故 $CD = 4$。
+  - id: q_ch27_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 无符号相似分类讨论
+    source: 数理图鉴精选
+    legacyId: ch27-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，$AB = 6, AC = 4$，点 $D$ 在 $AB$ 上且 $AD = 2$，点 $E$ 在 $AC$ 上。若 $\triangle ADE$ 与 $\triangle ABC$
+      相似，则 $AE$ 的长为（  ）
+    options:
+      - key: A
+        content: $\frac{4}{3}$
+      - key: B
+        content: $3$
+      - key: C
+        content: $\frac{4}{3}$ 或 $3$
+      - key: D
+        content: $2$ 或 $3$
+    answer: C
+    explanation: 文字“相似”未固定对应顺序！① $\frac{AD}{AB} = \frac{AE}{AC} \Rightarrow AE = \frac{4}{3}$；② $\frac{AD}{AC} =
+      \frac{AE}{AB} \Rightarrow AE = 3$！
+  - id: q_ch27_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 平行四边形8字型相似
+    source: 数理图鉴精选
+    legacyId: ch27-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在平行四边形 $ABCD$ 中，$E$ 是 $BC$ 中点，$AE$ 交对角线 $BD$ 于 $F$。若 $S_{\triangle BEF} = 2$，则 $S_{\triangle ADF} =$（  ）
+    options:
+      - key: A
+        content: $4$
+      - key: B
+        content: $6$
+      - key: C
+        content: $8$
+      - key: D
+        content: $12$
+    answer: C
+    explanation: $\triangle BEF \sim \triangle DAF$（8 字型），相似比 $\frac{BE}{AD} = \frac{1}{2}$，面积比为 $1:4$，故 $S_{\triangle ADF}
+      = 2 \times 4 = 8$！
+  - id: q_ch27_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 三角形内接正方形相似
+    source: 数理图鉴精选
+    legacyId: ch27-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，底边 $BC = 12$，高 $AH = 6$，内接正方形 $DEFG$ 的一边 $DE$ 在 $BC$ 上，$F, G$ 分别在 $AC, AB$ 上，则该正方形边长为（  ）
+    options:
+      - key: A
+        content: $3$
+      - key: B
+        content: $4$
+      - key: C
+        content: $4.5$
+      - key: D
+        content: $5$
+    answer: B
+    explanation: 设边长为 $x$，由 $\triangle AGF \sim \triangle ABC$ 得 $\frac{x}{12} = \frac{6 - x}{6} \Rightarrow 6x = 72 - 12x
+      \Rightarrow x = 4$！
+  - id: q_ch27_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 相似性质周长与面积
+    source: 数理图鉴分册验收
+    legacyId: 9b-04
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: "若 $\\triangle ABC \\sim \\triangle DEF$，相似比为 $2 : 3$，且 $\\triangle ABC$ 的面积为 $12$，则 $\\triangle DEF$ 的面积为（  ）"
+    options:
+      - key: A
+        content: $18$
+      - key: B
+        content: $27$
+      - key: C
+        content: $36$
+      - key: D
+        content: $24$
+    answer: B
+    explanation: "面积比为 $2^2 : 3^2 = 4 : 9$，故 $S_{\\triangle DEF} = 12 \\times \\frac{9}{4} = 27$。"
+  - id: q_ch27_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 一线三等角相似模型
+    source: 数理图鉴分册验收
+    legacyId: 9b-05
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在等边 $\triangle ABC$ 中，边长为 $6$，点 $D$ 在 $BC$ 上且 $BD = 2$，点 $E$ 在 $AC$ 上且 $\angle ADE = 60^\circ$，则 $CE$ 的长为（  ）
+    options:
+      - key: A
+        content: $\frac{4}{3}$
+      - key: B
+        content: $\frac{2}{3}$
+      - key: C
+        content: $2$
+      - key: D
+        content: $\frac{8}{3}$
+    answer: A
+    explanation: 一线三等角：$\triangle ABD \sim \triangle DCE$！由 $\frac{AB}{DC} = \frac{BD}{CE}$ 得 $\frac{6}{4} = \frac{2}{CE}
+      \Rightarrow CE = \frac{4}{3}$！
+  - id: q_ch27_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 反A型母子相似
+    source: 数理图鉴分册验收
+    legacyId: 9b-06
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，点 $D$ 在 $AB$ 上，若 $\angle ACD = \angle B$，$AD = 4, DB = 5$，则 $AC$ 的长为（  ）
+    options:
+      - key: A
+        content: $6$
+      - key: B
+        content: $2\sqrt{5}$
+      - key: C
+        content: $4.5$
+      - key: D
+        content: $3\sqrt{5}$
+    answer: A
+    explanation: 由 AA 得 $\triangle ACD \sim \triangle ABC$（母子型），故 $AC^2 = AD \cdot AB = 4 \times (4 + 5) = 36 \Rightarrow AC = 6$！

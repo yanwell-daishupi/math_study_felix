@@ -1,0 +1,224 @@
+# 第 11 章：三角形（8a）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch11
+bookId: 8a
+chapterTitle: 三角形
+questions:
+  - id: q_ch11_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 等腰三边检验
+    source: 数理图鉴精选
+    legacyId: ch11-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 一个等腰三角形的两边长分别为 $3$ 和 $7$，则这个三角形的周长是（  ）
+    options:
+      - key: A
+        content: $13$
+      - key: B
+        content: $17$
+      - key: C
+        content: $13$ 或 $17$
+      - key: D
+        content: $10$
+    answer: B
+    explanation: 若腰为 $3$，则 $3 + 3 < 7$ 不能构成三角形，故腰必为 $7$，周长 $= 7 + 7 + 3 = 17$。
+  - id: q_ch11_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 多边形内外角和
+    source: 数理图鉴精选
+    legacyId: ch11-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若一个多边形的内角和等于它外角和的 $3$ 倍，则这个多边形的边数是（  ）
+    options:
+      - key: A
+        content: $6$
+      - key: B
+        content: $7$
+      - key: C
+        content: $8$
+      - key: D
+        content: $9$
+    answer: C
+    explanation: 由 $(n - 2)\cdot 180^\circ = 3 \times 360^\circ$ 得 $n - 2 = 6$，故 $n = 8$。
+  - id: q_ch11_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 中线平分面积
+    source: 数理图鉴精选
+    legacyId: ch11-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，$AD$ 是 $BC$ 边上的中线，$E$ 是 $AD$ 的中点。若 $S_{\triangle ABC} = 24$，则 $S_{\triangle ABE} =$（  ）
+    options:
+      - key: A
+        content: $12$
+      - key: B
+        content: $8$
+      - key: C
+        content: $6$
+      - key: D
+        content: $4$
+    answer: C
+    explanation: 中线平分面积：$S_{\triangle ABD} = \frac{1}{2} S_{\triangle ABC} = 12$，同理 $S_{\triangle ABE} = \frac{1}{2}
+      S_{\triangle ABD} = 6$。
+  - id: q_ch11_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 三边关系化简绝对值
+    source: 数理图鉴精选
+    legacyId: ch11-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知 $a, b, c$ 是三角形的三边长，化简 $|a + b - c| - |c - a - b|$ 的结果是（  ）
+    options:
+      - key: A
+        content: $0$
+      - key: B
+        content: $2a + 2b - 2c$
+      - key: C
+        content: $2c - 2a - 2b$
+      - key: D
+        content: $2a - 2c$
+    answer: A
+    explanation: 由两边之和大于第三边知 $a + b - c > 0$，$c - a - b < 0$，原式 $= (a + b - c) - [-(c - a - b)] = (a + b - c) - (a + b - c) = 0$。
+  - id: q_ch11_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 双角平分线夹角模型
+    source: 数理图鉴精选
+    legacyId: ch11-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，$\angle A = 64^\circ$，$\angle ABC$ 与 $\angle ACB$ 的内角平分线交于点 $I$，则 $\angle BIC =$（  ）
+    options:
+      - key: A
+        content: $116^\circ$
+      - key: B
+        content: $122^\circ$
+      - key: C
+        content: $128^\circ$
+      - key: D
+        content: $132^\circ$
+    answer: B
+    explanation: 内角平分线模型：$\angle BIC = 90^\circ + \frac{1}{2}\angle A = 90^\circ + 32^\circ = 122^\circ$。
+  - id: q_ch11_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 截角多边形边数分类
+    source: 数理图鉴精选
+    legacyId: ch11-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 把一个五边形沿一条直线剪去一个角后，所得新多边形的内角和可能是（  ）
+    options:
+      - key: A
+        content: $360^\circ$ 或 $540^\circ$
+      - key: B
+        content: $540^\circ$ 或 $720^\circ$
+      - key: C
+        content: $360^\circ$、$540^\circ$ 或 $720^\circ$
+      - key: D
+        content: 只能是 $720^\circ$
+    answer: C
+    explanation: 一刀剪角可能使边数 $-1$（四边形 $360^\circ$）、不变（五边形 $540^\circ$）或 $+1$（六边形 $720^\circ$）！
+  - id: q_ch11_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 正多边形外角求边数
+    source: 数理图鉴分册验收
+    legacyId: 8a-01
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若一个正多边形的每个内角都比其外角大 $108^\circ$，则这个正多边形的边数是（  ）
+    options:
+      - key: A
+        content: $8$
+      - key: B
+        content: $9$
+      - key: C
+        content: $10$
+      - key: D
+        content: $12$
+    answer: C
+    explanation: 设外角为 $x$，则 $(180 - x) - x = 108 \Rightarrow x = 36^\circ$，边数 $n = \frac{360^\circ}{36^\circ} = 10$。
+  - id: q_ch11_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 内外角平分线模型
+    source: 数理图鉴分册验收
+    legacyId: 8a-02
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，$\angle A = 50^\circ$，$\angle ABC$ 的内角平分线与 $\angle ACD$（外角）的平分线交于点 $P$，则 $\angle P =$（  ）
+    options:
+      - key: A
+        content: $25^\circ$
+      - key: B
+        content: $50^\circ$
+      - key: C
+        content: $65^\circ$
+      - key: D
+        content: $115^\circ$
+    answer: A
+    explanation: 一内一外角平分线经典结论：$\angle P = \frac{1}{2}\angle A = 25^\circ$！
+  - id: q_ch11_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 三边整数个数统计
+    source: 数理图鉴分册验收
+    legacyId: 8a-03
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若三角形的两边长分别为 $4$ 和 $7$，且周长为奇数，则第三边可取的整数值有（  ）
+    options:
+      - key: A
+        content: $3$ 个
+      - key: B
+        content: $4$ 个
+      - key: C
+        content: $5$ 个
+      - key: D
+        content: $7$ 个
+    answer: B
+    explanation: 由 $3 < c < 11$，整数 $c$ 可取 $4,5,6,7,8,9,10$；因 $4 + 7 = 11$ 为奇数，要使周长为奇数则 $c$ 必为偶数：$4, 6, 8, 10$ 共 $4$ 个！

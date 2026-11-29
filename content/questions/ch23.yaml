@@ -1,0 +1,225 @@
+# 第 23 章：旋转（9a）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch23
+bookId: 9a
+chapterTitle: 旋转
+questions:
+  - id: q_ch23_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 中心对称图形辨析
+    source: 数理图鉴精选
+    legacyId: ch23-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 下列图形中，**既是**轴对称图形，**又是**中心对称图形的是（  ）
+    options:
+      - key: A
+        content: 等边三角形
+      - key: B
+        content: 平行四边形
+      - key: C
+        content: 菱形
+      - key: D
+        content: 等腰梯形
+    answer: C
+    explanation: 等边三角形与等腰梯形仅轴对称；平行四边形仅中心对称；菱形两者兼具！
+  - id: q_ch23_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 原点对称求参
+    source: 数理图鉴精选
+    legacyId: ch23-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若点 $A(a, -3)$ 与点 $B(4, b)$ 关于原点对称，则 $a + b$ 的值为（  ）
+    options:
+      - key: A
+        content: $1$
+      - key: B
+        content: $-1$
+      - key: C
+        content: $7$
+      - key: D
+        content: $-7$
+    answer: B
+    explanation: 关于原点对称横纵坐标均互为相反数，得 $a = -4, b = 3$，故 $a + b = -1$。
+  - id: q_ch23_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 旋转性质求角
+    source: 数理图鉴精选
+    legacyId: ch23-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 将 $\triangle ABC$ 绕点 $A$ 顺时针旋转 $50^\circ$ 得 $\triangle AB'C'$，则 $\angle ABB'$ 的度数为（  ）
+    options:
+      - key: A
+        content: $50^\circ$
+      - key: B
+        content: $65^\circ$
+      - key: C
+        content: $70^\circ$
+      - key: D
+        content: $130^\circ$
+    answer: B
+    explanation: 旋转前后 $AB = AB'$ 且旋转角 $\angle BAB' = 50^\circ$，等腰三角形底角 $= \frac{180^\circ - 50^\circ}{2} = 65^\circ$！
+  - id: q_ch23_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 旋转手拉手模型
+    source: 数理图鉴精选
+    legacyId: ch23-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 共顶点的等边 $\triangle OAB$ 与等边 $\triangle OCD$ 绕 $O$ 任意旋转，连接 $AC, BD$ 交于点 $P$，则 $\angle APB$ 的锐角大小恒为（  ）
+    options:
+      - key: A
+        content: $30^\circ$
+      - key: B
+        content: $45^\circ$
+      - key: C
+        content: $60^\circ$
+      - key: D
+        content: $90^\circ$
+    answer: C
+    explanation: 手拉手全等 $\triangle OAC \cong \triangle OBD$，对应直线夹角等于旋转角 $60^\circ$！
+  - id: q_ch23_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 坐标系90度旋转
+    source: 数理图鉴精选
+    legacyId: ch23-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 将点 $P(2, 3)$ 绕坐标原点逆时针旋转 $90^\circ$ 后得到的对应点 $P'$ 的坐标是（  ）
+    options:
+      - key: A
+        content: $(-3, 2)$
+      - key: B
+        content: $(3, -2)$
+      - key: C
+        content: $(-2, -3)$
+      - key: D
+        content: $(-3, -2)$
+    answer: A
+    explanation: 绕原点逆时针旋转 $90^\circ$ 规律：$(x, y) \to (-y, x)$，故 $(2, 3) \to (-3, 2)$。
+  - id: q_ch23_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 鸡爪旋转与勾股定理
+    source: 数理图鉴精选
+    legacyId: ch23-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 点 $P$ 在等边 $\triangle ABC$ 内部，且 $PA = 3, PB = 4, PC = 5$，则 $\angle APB$ 的度数是（  ）
+    options:
+      - key: A
+        content: $120^\circ$
+      - key: B
+        content: $135^\circ$
+      - key: C
+        content: $150^\circ$
+      - key: D
+        content: $145^\circ$
+    answer: C
+    explanation: 将 $\triangle APB$ 绕 $A$ 逆时针旋转 $60^\circ$ 得 $\triangle AP'C$，则 $\triangle APP'$ 为等边三角形（$PP' = 3, \angle AP'P
+      = 60^\circ$），又 $3^2 + 4^2 = 5^2$ 知 $\angle PP'C = 90^\circ$，故 $\angle APB = \angle AP'C = 60^\circ + 90^\circ =
+      150^\circ$！
+  - id: q_ch23_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 旋转三要素与面积
+    source: 数理图鉴分册验收
+    legacyId: 9a-07
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在正方形 $ABCD$ 中，将 $\triangle ABE$ 绕点 $A$ 逆时针旋转 $90^\circ$ 到 $\triangle ADF$，若 $AE = 4$，则 $\triangle AEF$ 的面积为（  ）
+    options:
+      - key: A
+        content: $4$
+      - key: B
+        content: $8$
+      - key: C
+        content: $16$
+      - key: D
+        content: $8\sqrt{2}$
+    answer: B
+    explanation: 旋转得 $AF = AE = 4$ 且 $\angle EAF = 90^\circ$，故 $S_{\triangle AEF} = \frac{1}{2} \times 4 \times 4 = 8$。
+  - id: q_ch23_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 中心对称平分面积
+    source: 数理图鉴分册验收
+    legacyId: 9a-08
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 经过中心对称图形对称中心的任意一条直线，都将这个图形分成面积（  ）的两部分。
+    options:
+      - key: A
+        content: 一定相等
+      - key: B
+        content: 不一定相等
+      - key: C
+        content: 仅矩形相等
+      - key: D
+        content: 成比例但不相等
+    answer: A
+    explanation: 中心对称图形核心性质：过对称中心的任何直线都把图形分成全等且面积相等的两部分！
+  - id: q_ch23_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 正方形半角45°旋转
+    source: 数理图鉴分册验收
+    legacyId: 9a-09
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在正方形 $ABCD$ 中，$E, F$ 分别在 $BC, CD$ 上且 $\angle EAF = 45^\circ$。若 $BE = 2, DF = 3$，则 $EF$ 的长为（  ）
+    options:
+      - key: A
+        content: $4$
+      - key: B
+        content: $5$
+      - key: C
+        content: $\sqrt{13}$
+      - key: D
+        content: $6$
+    answer: B
+    explanation: 经典“半角模型”：将 $\triangle ADF$ 绕 $A$ 顺时针旋转 $90^\circ$ 拼接至 $AB$ 旁，证全等即得结论 $EF = BE + DF = 2 + 3 = 5$！

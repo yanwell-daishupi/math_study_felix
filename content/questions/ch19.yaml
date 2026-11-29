@@ -1,0 +1,226 @@
+# 第 19 章：一次函数（8b）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch19
+bookId: 8b
+chapterTitle: 一次函数
+questions:
+  - id: q_ch19_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 不经过象限临界条件
+    source: 数理图鉴精选
+    legacyId: ch19-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若一次函数 $y = (k-1)x + k$ 的图像不经过第三象限，则 $k$ 的取值范围是（  ）
+    options:
+      - key: A
+        content: $0 < k < 1$
+      - key: B
+        content: $0 \le k < 1$
+      - key: C
+        content: $k < 1$
+      - key: D
+        content: $k \ge 0$
+    answer: B
+    explanation: 向下倾斜需 $k - 1 < 0 \Rightarrow k < 1$，不经过第三象限允许过原点，故 $k \ge 0$，合为 $0 \le k < 1$。
+  - id: q_ch19_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 一次函数单调比大小
+    source: 数理图鉴精选
+    legacyId: ch19-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 点 $A(-2, y_1)$ 和 $B(3, y_2)$ 在直线 $y = (-a^2 - 1)x + 5$ 上，则 $y_1$ 与 $y_2$ 的大小关系是（  ）
+    options:
+      - key: A
+        content: $y_1 > y_2$
+      - key: B
+        content: $y_1 < y_2$
+      - key: C
+        content: $y_1 = y_2$
+      - key: D
+        content: 无法确定
+    answer: A
+    explanation: 因 $-a^2 - 1 \le -1 < 0$，函数单调递减；又 $-2 < 3$，故 $y_1 > y_2$！
+  - id: q_ch19_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 函数与不等式交点
+    source: 数理图鉴精选
+    legacyId: ch19-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 直线 $y_1 = x + b$ 与 $y_2 = kx - 1$ 相交于点 $P(-1, 2)$，则不等式 $x + b > kx - 1$ 的解集在 $k < 1$ 时是（  ）
+    options:
+      - key: A
+        content: $x > -1$
+      - key: B
+        content: $x < -1$
+      - key: C
+        content: $x > 2$
+      - key: D
+        content: $x < 2$
+    answer: A
+    explanation: 比较斜率：$1 > k$，说明在交点 $x = -1$ 右侧，斜率更大的 $y_1$ 位于 $y_2$ 上方，故解集为 $x > -1$。
+  - id: q_ch19_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 已知区间值域分类讨论
+    source: 数理图鉴精选
+    legacyId: ch19-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 一次函数 $y = kx + b$ 当 $-1 \le x \le 3$ 时，对应的函数值范围是 $1 \le y \le 9$，则 $k + b$ 的值为（  ）
+    options:
+      - key: A
+        content: $5$
+      - key: B
+        content: $7$
+      - key: C
+        content: $5$ 或 $3$
+      - key: D
+        content: $7$ 或 $3$
+    answer: A
+    explanation: ① 若 $k > 0$，过 $(-1,1)$ 和 $(3,9)$，得 $k=2, b=3$，$k+b=5$；② 若 $k < 0$，过 $(-1,9)$ 和 $(3,1)$，得 $k=-2,
+      b=7$，$k+b=5$！神奇的是两种情况 $k + b$（即 $x = 1$ 处的函数值）都是 $5$！
+  - id: q_ch19_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 直线过定点问题
+    source: 数理图鉴精选
+    legacyId: ch19-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 无论实数 $m$ 取何值，直线 $y = mx - 2m + 3$ 恒经过的定点坐标是（  ）
+    options:
+      - key: A
+        content: $(2, 3)$
+      - key: B
+        content: $(-2, 3)$
+      - key: C
+        content: $(2, -3)$
+      - key: D
+        content: $(3, 2)$
+    answer: A
+    explanation: 整理为 $y = m(x - 2) + 3$，令 $x - 2 = 0$ 得 $x = 2, y = 3$，与 $m$ 无关！
+  - id: q_ch19_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 直线与坐标轴围成面积双解
+    source: 数理图鉴精选
+    legacyId: ch19-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 直线 $y = 2x + b$ 与两坐标轴围成的三角形面积为 $4$，则 $b$ 的值为（  ）
+    options:
+      - key: A
+        content: $4$
+      - key: B
+        content: $-4$
+      - key: C
+        content: $\pm 4$
+      - key: D
+        content: $\pm 2$
+    answer: C
+    explanation: 与两轴交点为 $(0, b)$ 和 $(-\frac{b}{2}, 0)$，面积 $= \frac{1}{2}|b|\cdot|\frac{b}{2}| = \frac{b^2}{4} = 4
+      \Rightarrow b^2 = 16 \Rightarrow b = \pm 4$！
+  - id: q_ch19_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 两直线平行求解析式
+    source: 数理图鉴分册验收
+    legacyId: 8b-10
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 直线 $l$ 与直线 $y = -2x + 1$ 平行，且经过点 $(1, 3)$，则直线 $l$ 与 $x$ 轴的交点坐标是（  ）
+    options:
+      - key: A
+        content: $(2.5, 0)$
+      - key: B
+        content: $(5, 0)$
+      - key: C
+        content: $(-2.5, 0)$
+      - key: D
+        content: $(1.5, 0)$
+    answer: A
+    explanation: 平行则 $k = -2$，代入 $(1, 3)$ 得 $b = 5$，即 $y = -2x + 5$；令 $y = 0$ 得 $x = 2.5$。
+  - id: q_ch19_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 两条一次函数参数符号综合
+    source: 数理图鉴分册验收
+    legacyId: 8b-11
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在同一坐标系中，若一次函数 $y = kx + b$ 过一、二、四象限，则函数 $y = bx - k$ 一定不经过（  ）
+    options:
+      - key: A
+        content: 第一象限
+      - key: B
+        content: 第二象限
+      - key: C
+        content: 第三象限
+      - key: D
+        content: 第四象限
+    answer: D
+    explanation: 由第一条过一、二、四象限知 $k < 0, b > 0$。则第二条斜率 $b > 0$、截距 $-k > 0$，过一、二、三象限，不经过第四象限！
+  - id: q_ch19_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 一次函数实际分段方案
+    source: 数理图鉴分册验收
+    legacyId: 8b-12
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 购买甲、乙两种商品共 $20$ 件，甲单价 $30$ 元，乙单价 $20$ 元，且甲的数量不少于乙的 $\frac{1}{3}$，总费用 $W$ 的最小值是（  ）
+    options:
+      - key: A
+        content: $400$ 元
+      - key: B
+        content: $450$ 元
+      - key: C
+        content: $460$ 元
+      - key: D
+        content: $500$ 元
+    answer: B
+    explanation: 设甲 $x$ 件，由 $x \ge \frac{1}{3}(20 - x)$ 得 $x \ge 5$。总费用 $W = 30x + 20(20 - x) = 10x + 400$（递增），故 $x = 5$
+      时取最小 $450$ 元！

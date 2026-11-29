@@ -1,0 +1,226 @@
+# 第 13 章：轴对称（8a）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch13
+bookId: 8a
+chapterTitle: 轴对称
+questions:
+  - id: q_ch13_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 等腰角分类讨论
+    source: 数理图鉴精选
+    legacyId: ch13-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 等腰三角形的一个内角是 $70^\circ$，则它的顶角度数是（  ）
+    options:
+      - key: A
+        content: $70^\circ$
+      - key: B
+        content: $40^\circ$
+      - key: C
+        content: $70^\circ$ 或 $40^\circ$
+      - key: D
+        content: $55^\circ$
+    answer: C
+    explanation: $70^\circ$ 为锐角，既可作顶角（$70^\circ$），也可作底角（此时顶角为 $180^\circ - 140^\circ = 40^\circ$）。
+  - id: q_ch13_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 垂直平分线周长转化
+    source: 数理图鉴精选
+    legacyId: ch13-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，$AB = AC = 10$，$AB$ 的垂直平分线交 $AC$ 于 $D$。若 $\triangle BCD$ 的周长为 $17$，则底边 $BC$ 的长为（  ）
+    options:
+      - key: A
+        content: $5$
+      - key: B
+        content: $7$
+      - key: C
+        content: $8$
+      - key: D
+        content: $9$
+    answer: B
+    explanation: 由中垂线性质 $AD = BD$，故 $C_{\triangle BCD} = BD + CD + BC = AC + BC = 17$，得 $BC = 17 - 10 = 7$。
+  - id: q_ch13_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 30度直角三角形性质
+    source: 数理图鉴精选
+    legacyId: ch13-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在等腰 $\triangle ABC$ 中，$AB = AC = 8$，$\angle B = 15^\circ$，则腰 $AB$ 上的高 $CD$ 的长为（  ）
+    options:
+      - key: A
+        content: $4$
+      - key: B
+        content: $4\sqrt{3}$
+      - key: C
+        content: $8$
+      - key: D
+        content: $2$
+    answer: A
+    explanation: 外角 $\angle DAC = \angle B + \angle C = 30^\circ$，在 $\text{Rt}\triangle ACD$ 中，$30^\circ$ 所对直角边 $CD =
+      \frac{1}{2} AC = 4$！
+  - id: q_ch13_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 将军饮马坐标求解
+    source: 数理图鉴精选
+    legacyId: ch13-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在坐标系中，$A(1, 2), B(4, 3)$，在 $x$ 轴上找一点 $P$ 使 $PA + PB$ 最小，则点 $P$ 的横坐标为（  ）
+    options:
+      - key: A
+        content: $2$
+      - key: B
+        content: $2.2$
+      - key: C
+        content: $2.5$
+      - key: D
+        content: $3$
+    answer: B
+    explanation: 作 $A$ 关于 $x$ 轴的对称点 $A'(1, -2)$，直线 $A'B$ 方程为 $y + 2 = \frac{5}{3}(x - 1)$，令 $y = 0$ 得 $x = 1 + \frac{6}{5} = 2.2$。
+  - id: q_ch13_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 等腰三角形高与腰夹角分类
+    source: 数理图鉴精选
+    legacyId: ch13-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 等腰三角形一腰上的高与另一腰的夹角为 $30^\circ$，则其顶角的度数为（  ）
+    options:
+      - key: A
+        content: $60^\circ$
+      - key: B
+        content: $120^\circ$
+      - key: C
+        content: $60^\circ$ 或 $120^\circ$
+      - key: D
+        content: $30^\circ$ 或 $150^\circ$
+    answer: C
+    explanation: 分锐角与钝角两类：高在内部时顶角 $= 90^\circ - 30^\circ = 60^\circ$；高在外部时顶角外角为 $60^\circ$，故顶角 $= 120^\circ$！
+  - id: q_ch13_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 等边三角形对称最值
+    source: 数理图鉴精选
+    legacyId: ch13-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在边长为 $6$ 的等边 $\triangle ABC$ 中，$AD$ 是高，$E$ 是 $AC$ 中点，$P$ 是 $AD$ 上一动点，则 $PC + PE$ 的最小值为（  ）
+    options:
+      - key: A
+        content: $3$
+      - key: B
+        content: $3\sqrt{3}$
+      - key: C
+        content: $6$
+      - key: D
+        content: $4.5$
+    answer: B
+    explanation: 因 $AD$ 是对称轴，$B$ 与 $C$ 关于 $AD$ 对称，故 $PC + PE = PB + PE \ge BE$。$BE$ 是等边三角形的高，长为 $3\sqrt{3}$！
+  - id: q_ch13_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 坐标轴对称求参
+    source: 数理图鉴分册验收
+    legacyId: 8a-07
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知点 $P(a + 1, 2b - 3)$ 与点 $Q(3, -1)$ 关于 $y$ 轴对称，则 $a + b$ 的值为（  ）
+    options:
+      - key: A
+        content: $-3$
+      - key: B
+        content: $-5$
+      - key: C
+        content: $3$
+      - key: D
+        content: $1$
+    answer: A
+    explanation: 关于 $y$ 轴对称：横坐标互为相反数 $a + 1 = -3 \Rightarrow a = -4$，纵坐标相等 $2b - 3 = -1 \Rightarrow b = 1$，故 $a + b = -3$。
+  - id: q_ch13_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 等腰三角形存在性计数
+    source: 数理图鉴分册验收
+    legacyId: 8a-08
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在坐标系中，点 $A(2, 2)$，在 $x$ 轴上找一点 $P$ 使 $\triangle OAP$ 为等腰三角形，满足条件的点 $P$ 共有（  ）
+    options:
+      - key: A
+        content: $2$ 个
+      - key: B
+        content: $3$ 个
+      - key: C
+        content: $4$ 个
+      - key: D
+        content: $5$ 个
+    answer: C
+    explanation: 分三类：“两圆一中垂”！① $OA = OP$（以 $O$ 为圆心画圆交 $x$ 轴 $2$ 点）；② $AO = AP$（以 $A$ 为圆心交 $x$ 轴 $(4,0)$ 共 $1$ 点）；③ $PO =
+      PA$（中垂线交 $(2,0)$ 共 $1$ 点）。合计 $4$ 个！
+  - id: q_ch13_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 两次对称周长最小
+    source: 数理图鉴分册验收
+    legacyId: 8a-09
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知 $\angle AOB = 30^\circ$，点 $P$ 在角内部且 $OP = 6$，$M, N$ 分别是 $OA, OB$ 上的动点，则 $\triangle PMN$ 周长的最小值为（  ）
+    options:
+      - key: A
+        content: $3$
+      - key: B
+        content: $6$
+      - key: C
+        content: $6\sqrt{3}$
+      - key: D
+        content: $12$
+    answer: B
+    explanation: 作 $P$ 关于 $OA, OB$ 的对称点 $P_1, P_2$，则 $OP_1 = OP_2 = 6$ 且 $\angle P_1OP_2 = 2\angle AOB = 60^\circ$，故
+      $\triangle OP_1P_2$ 为等边三角形，最小周长 $= P_1P_2 = 6$！

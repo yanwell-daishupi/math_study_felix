@@ -1,0 +1,147 @@
+# 全六册综合验收测验配置（与题库题目解耦，仅引用不可变 questionIds）
+
+papers:
+  - id: exam_7a_v1
+    bookId: 7a
+    title: 七年级上册 · 综合验收测验
+    subtitle: 覆盖第 1～4 章全部核心与高频易错考点（有理数、整式加减、一元一次方程、几何初步），中高级综合难度
+    recommendedMinutes: 25
+    mode: fixed
+    questionIds:
+      - q_ch01_0007
+      - q_ch01_0008
+      - q_ch01_0009
+      - q_ch02_0007
+      - q_ch02_0008
+      - q_ch02_0009
+      - q_ch03_0007
+      - q_ch03_0008
+      - q_ch03_0009
+      - q_ch04_0007
+      - q_ch04_0008
+      - q_ch04_0009
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+  - id: exam_7b_v1
+    bookId: 7b
+    title: 七年级下册 · 综合验收测验
+    subtitle: 全面覆盖第 5～10 章（平行线、实数、坐标系、二元一次方程组、不等式组、统计图表），中高级综合诊断
+    recommendedMinutes: 30
+    mode: fixed
+    questionIds:
+      - q_ch05_0007
+      - q_ch05_0008
+      - q_ch05_0009
+      - q_ch06_0007
+      - q_ch06_0008
+      - q_ch07_0007
+      - q_ch07_0008
+      - q_ch07_0009
+      - q_ch08_0007
+      - q_ch08_0008
+      - q_ch08_0009
+      - q_ch09_0007
+      - q_ch09_0008
+      - q_ch10_0007
+      - q_ch10_0008
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+  - id: exam_8a_v1
+    bookId: 8a
+    title: 八年级上册 · 综合验收测验
+    subtitle: 全面覆盖第 11～15 章（三角形、全等三角形、轴对称、整式乘除因式分解、分式），中高级综合诊断
+    recommendedMinutes: 30
+    mode: fixed
+    questionIds:
+      - q_ch11_0007
+      - q_ch11_0008
+      - q_ch11_0009
+      - q_ch12_0007
+      - q_ch12_0008
+      - q_ch12_0009
+      - q_ch13_0007
+      - q_ch13_0008
+      - q_ch13_0009
+      - q_ch14_0007
+      - q_ch14_0008
+      - q_ch14_0009
+      - q_ch15_0007
+      - q_ch15_0008
+      - q_ch15_0009
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+  - id: exam_8b_v1
+    bookId: 8b
+    title: 八年级下册 · 综合验收测验
+    subtitle: 全面覆盖第 16～20 章（二次根式、勾股定理、特殊平行四边形、一次函数、数据分析），中高级综合诊断
+    recommendedMinutes: 30
+    mode: fixed
+    questionIds:
+      - q_ch16_0007
+      - q_ch16_0008
+      - q_ch16_0009
+      - q_ch17_0007
+      - q_ch17_0008
+      - q_ch17_0009
+      - q_ch18_0007
+      - q_ch18_0008
+      - q_ch18_0009
+      - q_ch19_0007
+      - q_ch19_0008
+      - q_ch19_0009
+      - q_ch20_0007
+      - q_ch20_0008
+      - q_ch20_0009
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+  - id: exam_9a_v1
+    bookId: 9a
+    title: 九年级上册 · 综合验收测验
+    subtitle: 全面覆盖第 21～25 章（一元二次方程、二次函数、旋转、圆、概率初步），冲刺中考中高级综合诊断
+    recommendedMinutes: 35
+    mode: fixed
+    questionIds:
+      - q_ch21_0007
+      - q_ch21_0008
+      - q_ch21_0009
+      - q_ch22_0007
+      - q_ch22_0008
+      - q_ch22_0009
+      - q_ch23_0007
+      - q_ch23_0008
+      - q_ch23_0009
+      - q_ch24_0007
+      - q_ch24_0008
+      - q_ch24_0009
+      - q_ch25_0007
+      - q_ch25_0008
+      - q_ch25_0009
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+  - id: exam_9b_v1
+    bookId: 9b
+    title: 九年级下册 · 综合验收测验
+    subtitle: 全面覆盖第 26～29 章（反比例函数、相似三角形、锐角三角函数、投影与视图），中考压轴前哨诊断
+    recommendedMinutes: 25
+    mode: fixed
+    questionIds:
+      - q_ch26_0007
+      - q_ch26_0008
+      - q_ch26_0009
+      - q_ch27_0007
+      - q_ch27_0008
+      - q_ch27_0009
+      - q_ch28_0007
+      - q_ch28_0008
+      - q_ch28_0009
+      - q_ch29_0007
+      - q_ch29_0008
+      - q_ch29_0009
+    status: published
+    version: 1
+    updatedAt: 2026-11-29

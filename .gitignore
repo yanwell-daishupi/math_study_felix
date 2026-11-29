@@ -4,6 +4,7 @@ node_modules/
 # Build outputs
 dist/
 dist-ssr/
+dist-qb/
 *.local
 
 # Native mobile generated projects (regenerate on macOS via `npx cap add ios`)

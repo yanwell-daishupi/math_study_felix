@@ -1,0 +1,224 @@
+# 第 1 章：有理数（7a）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch01
+bookId: 7a
+chapterTitle: 有理数
+questions:
+  - id: q_ch01_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 乘方符号辨析
+    source: 数理图鉴精选
+    legacyId: ch01-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 计算 $-2^2 + (-2)^2 - (-1)^{2025}$ 的结果是（  ）
+    options:
+      - key: A
+        content: $1$
+      - key: B
+        content: $-1$
+      - key: C
+        content: $9$
+      - key: D
+        content: $-7$
+    answer: A
+    explanation: $-2^2 = -4$，$(-2)^2 = 4$，$(-1)^{2025} = -1$，原式 $= -4 + 4 - (-1) = 1$。
+  - id: q_ch01_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 数轴距离双解
+    source: 数理图鉴精选
+    legacyId: ch01-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 数轴上到点 $-2$ 的距离等于 $3$ 的点所表示的数是（  ）
+    options:
+      - key: A
+        content: $1$
+      - key: B
+        content: $-5$
+      - key: C
+        content: $1$ 或 $-5$
+      - key: D
+        content: $5$ 或 $-1$
+    answer: C
+    explanation: 由 $|x - (-2)| = 3$ 得 $x + 2 = \pm 3$，解得 $x = 1$ 或 $x = -5$。
+  - id: q_ch01_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 非负性模型
+    source: 数理图鉴精选
+    legacyId: ch01-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若 $|a - 2| + (b + 3)^2 = 0$，则 $a^b$ 的值是（  ）
+    options:
+      - key: A
+        content: $-8$
+      - key: B
+        content: $\frac{1}{8}$
+      - key: C
+        content: $-6$
+      - key: D
+        content: $8$
+    answer: B
+    explanation: 由非负性得 $a - 2 = 0, b + 3 = 0$，即 $a = 2, b = -3$，故 $a^b = 2^{-3} = \frac{1}{8}$。
+  - id: q_ch01_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 绝对值分类讨论
+    source: 数理图鉴精选
+    legacyId: ch01-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知 $|a| = 5, |b| = 2$，且 $a + b < 0$，则 $a - b$ 的值是（  ）
+    options:
+      - key: A
+        content: $-3$ 或 $-7$
+      - key: B
+        content: $3$ 或 $7$
+      - key: C
+        content: $-7$ 或 $3$
+      - key: D
+        content: $-3$ 或 $7$
+    answer: A
+    explanation: 因 $a + b < 0$ 且 $|a| > |b|$，故 $a = -5$，$b$ 可取 $2$ 或 $-2$。当 $b=2$ 时 $a-b=-7$；当 $b=-2$ 时 $a-b=-3$。
+  - id: q_ch01_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 数轴化简绝对值
+    source: 数理图鉴精选
+    legacyId: ch01-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 有理数 $a, b$ 在数轴上满足 $a < 0 < b$ 且 $|a| > |b|$，则化简 $|a + b| - |b - a|$ 的结果是（  ）
+    options:
+      - key: A
+        content: $2a$
+      - key: B
+        content: $-2b$
+      - key: C
+        content: $2b$
+      - key: D
+        content: $-2a$
+    answer: B
+    explanation: 由条件知 $a + b < 0$，$b - a > 0$，故原式 $= -(a + b) - (b - a) = -a - b - b + a = -2b$。
+  - id: q_ch01_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 绝对值几何最值
+    source: 数理图鉴精选
+    legacyId: ch01-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 式子 $|x + 1| + |x - 4|$ 的最小值是（  ）
+    options:
+      - key: A
+        content: $3$
+      - key: B
+        content: $4$
+      - key: C
+        content: $5$
+      - key: D
+        content: $0$
+    answer: C
+    explanation: 几何意义为数轴上点 $x$ 到 $-1$ 和 $4$ 两点的距离之和，当 $-1 \le x \le 4$ 时取最小值，即为两定点距离 $4 - (-1) = 5$。
+  - id: q_ch01_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 有理数综合运算
+    source: 数理图鉴分册验收
+    legacyId: 7a-01
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 计算 $-1^4 - (1 - 0.5) \times \frac{1}{3} \times [2 - (-3)^2]$ 的值是（  ）
+    options:
+      - key: A
+        content: $\frac{1}{6}$
+      - key: B
+        content: $-\frac{1}{6}$
+      - key: C
+        content: $\frac{13}{6}$
+      - key: D
+        content: $-\frac{13}{6}$
+    answer: A
+    explanation: $-1^4 = -1$，$2 - (-3)^2 = 2 - 9 = -7$，原式 $= -1 - \frac{1}{6} \times (-7) = -1 + \frac{7}{6} = \frac{1}{6}$。
+  - id: q_ch01_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 绝对值符号化简
+    source: 数理图鉴分册验收
+    legacyId: 7a-02
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若非零有理数 $a, b$ 满足 $\frac{|a|}{a} + \frac{|b|}{b} = 0$，则 $\frac{|ab|}{ab}$ 的值为（  ）
+    options:
+      - key: A
+        content: $1$
+      - key: B
+        content: $-1$
+      - key: C
+        content: $0$
+      - key: D
+        content: $\pm 1$
+    answer: B
+    explanation: 和为 $0$ 说明 $a, b$ 必为一正一负，故 $ab < 0$，从而 $\frac{|ab|}{ab} = -1$。
+  - id: q_ch01_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 数轴动点距离
+    source: 数理图鉴分册验收
+    legacyId: 7a-03
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 数轴上点 $A$ 表示 $-4$，点 $B$ 表示 $8$，点 $P$ 到 $A$ 的距离是到 $B$ 距离的 $2$ 倍，则点 $P$ 表示的数为（  ）
+    options:
+      - key: A
+        content: $4$
+      - key: B
+        content: $20$
+      - key: C
+        content: $4$ 或 $20$
+      - key: D
+        content: $0$ 或 $16$
+    answer: C
+    explanation: 由 $|x + 4| = 2|x - 8|$：当 $P$ 在 $A, B$ 之间得 $x + 4 = 2(8 - x) \Rightarrow x = 4$；当 $P$ 在 $B$ 右侧得 $x + 4 = 2(x
+      - 8) \Rightarrow x = 20$。

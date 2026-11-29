@@ -1,0 +1,227 @@
+# 第 8 章：二元一次方程组（7b）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch08
+bookId: 7b
+chapterTitle: 二元一次方程组
+questions:
+  - id: q_ch08_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 整体相加消元
+    source: 数理图鉴精选
+    legacyId: ch08-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知 $\begin{cases} 2x + y = 7 \\ x + 2y = 8 \end{cases}$，则 $x + y$ 的值是（  ）
+    options:
+      - key: A
+        content: $3$
+      - key: B
+        content: $5$
+      - key: C
+        content: $7$
+      - key: D
+        content: $15$
+    answer: B
+    explanation: 两式直接相加得 $3(x + y) = 15$，故 $x + y = 5$。
+  - id: q_ch08_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 方程组定义
+    source: 数理图鉴精选
+    legacyId: ch08-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若方程 $x^{2m-1} + 3y^{n+2} = 7$ 是二元一次方程，则 $m + n$ 的值为（  ）
+    options:
+      - key: A
+        content: $0$
+      - key: B
+        content: $1$
+      - key: C
+        content: $2$
+      - key: D
+        content: $-1$
+    answer: A
+    explanation: 由二元一次方程定义得 $2m - 1 = 1 \Rightarrow m = 1$，$n + 2 = 1 \Rightarrow n = -1$，故 $m + n = 0$。
+  - id: q_ch08_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 含参方程组同解
+    source: 数理图鉴精选
+    legacyId: ch08-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若 $\begin{cases} x = 2 \\ y = -1 \end{cases}$ 是方程组 $\begin{cases} ax + by = 1 \\ bx + ay = 5 \end{cases}$ 的解，则 $a
+      + b$ 的值是（  ）
+    options:
+      - key: A
+        content: $6$
+      - key: B
+        content: $2$
+      - key: C
+        content: $3$
+      - key: D
+        content: $-6$
+    answer: A
+    explanation: 代入得 $2a - b = 1$ 和 $2b - a = 5$，两式相加直接得 $a + b = 6$！
+  - id: q_ch08_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 看错系数还原
+    source: 数理图鉴精选
+    legacyId: ch08-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 解方程组 $\begin{cases} ax + by = 2 \\ cx - 7y = 8 \end{cases}$ 时，甲正确解得 $x = 3, y = -2$，乙把 $c$ 写错解得 $x = -2, y = 2$，则
+      $a + b + c =$（  ）
+    options:
+      - key: A
+        content: $5$
+      - key: B
+        content: $7$
+      - key: C
+        content: $9$
+      - key: D
+        content: $3$
+    answer: B
+    explanation: 将甲解代入第二式：$3c + 14 = 8 \Rightarrow c = -2$。甲乙均未看错第一式，代入得 $3a - 2b = 2$ 且 $-2a + 2b = 2$，两式相加得 $a = 4$，代回得 $b
+      = 5$，故 $a + b + c = 4 + 5 - 2 = 7$。
+  - id: q_ch08_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 换元法解方程组
+    source: 数理图鉴精选
+    legacyId: ch08-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若关于 $x, y$ 的方程组 $\begin{cases} a_1x + b_1y = c_1 \\ a_2x + b_2y = c_2 \end{cases}$ 的解为 $\begin{cases} x = 3 \\ y =
+      4 \end{cases}$，则方程组 $\begin{cases} a_1(x+1) + b_1(y-2) = c_1 \\ a_2(x+1) + b_2(y-2) = c_2 \end{cases}$ 的解是（  ）
+    options:
+      - key: A
+        content: $x = 4, y = 2$
+      - key: B
+        content: $x = 2, y = 6$
+      - key: C
+        content: $x = 4, y = 6$
+      - key: D
+        content: $x = 2, y = 2$
+    answer: B
+    explanation: 整体换元：令 $x + 1 = 3, y - 2 = 4$，立得 $x = 2, y = 6$！
+  - id: q_ch08_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 不定方程正整数解
+    source: 数理图鉴精选
+    legacyId: ch08-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 某班用 $50$ 元买单价分别为 $4$ 元和 $6$ 元的两种笔记本（两种都要买，钱恰好花完），不同的购买方案共有（  ）
+    options:
+      - key: A
+        content: $3$ 种
+      - key: B
+        content: $4$ 种
+      - key: C
+        content: $5$ 种
+      - key: D
+        content: $2$ 种
+    answer: B
+    explanation: 列方程 $4x + 6y = 50 \Rightarrow 2x + 3y = 25$。因 $2x$ 为偶数，故 $y$ 必为正奇数：$y = 1, 3, 5, 7$ 对应 $x = 11, 8, 5, 2$，共 $4$ 种方案。
+  - id: q_ch08_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 三元轮换整体求和
+    source: 数理图鉴分册验收
+    legacyId: 7b-09
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知 $\begin{cases} x + y = 5 \\ y + z = 7 \\ z + x = 6 \end{cases}$，则 $x + y + z$ 的值为（  ）
+    options:
+      - key: A
+        content: $9$
+      - key: B
+        content: $18$
+      - key: C
+        content: $6$
+      - key: D
+        content: $12$
+    answer: A
+    explanation: 三式全相加得 $2(x + y + z) = 18$，除以 $2$ 即得 $x + y + z = 9$。
+  - id: q_ch08_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 方程组无解条件
+    source: 数理图鉴分册验收
+    legacyId: 7b-10
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若关于 $x, y$ 的方程组 $\begin{cases} 2x - y = 3 \\ kx - 2y = 5 \end{cases}$ 无解，则 $k$ 的值为（  ）
+    options:
+      - key: A
+        content: $2$
+      - key: B
+        content: $4$
+      - key: C
+        content: $-4$
+      - key: D
+        content: $1$
+    answer: B
+    explanation: 一式乘 $2$ 得 $4x - 2y = 6$；与 $kx - 2y = 5$ 对比，当 $k = 4$ 时左边相同而右边 $6 \ne 5$，方程组无解！
+  - id: q_ch08_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 二元方程组实际建模
+    source: 数理图鉴分册验收
+    legacyId: 7b-11
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 用白铁皮做罐头盒，每张铁皮可制盒身 $16$ 个或盒底 $43$ 个，一个盒身配两个盒底。现有 $150$ 张铁皮，设 $x$ 张制盒身、$y$ 张制盒底刚好配套，则正确方程组是（  ）
+    options:
+      - key: A
+        content: $\begin{cases} x+y=150 \\ 16x=43y \end{cases}$
+      - key: B
+        content: $\begin{cases} x+y=150 \\ 2\times 16x=43y \end{cases}$
+      - key: C
+        content: $\begin{cases} x+y=150 \\ 16x=2\times 43y \end{cases}$
+      - key: D
+        content: $\begin{cases} x+y=150 \\ 16x+43y=150 \end{cases}$
+    answer: B
+    explanation: 盒底个数必须是盒身个数的 $2$ 倍，即 $43y = 2 \times 16x$（易错把 $2$ 乘在盒底那边！）。

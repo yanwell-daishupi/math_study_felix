@@ -1,0 +1,228 @@
+# 第 4 章：几何图形初步（7a）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch04
+bookId: 7a
+chapterTitle: 几何图形初步
+questions:
+  - id: q_ch04_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 无图角度分类
+    source: 数理图鉴精选
+    legacyId: ch04-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知 $\angle AOB = 70^\circ$，$\angle BOC = 30^\circ$，则 $\angle AOC$ 的度数为（  ）
+    options:
+      - key: A
+        content: $100^\circ$
+      - key: B
+        content: $40^\circ$
+      - key: C
+        content: $100^\circ$ 或 $40^\circ$
+      - key: D
+        content: $50^\circ$
+    answer: C
+    explanation: 无图需分类：射线 $OC$ 在 $\angle AOB$ 外部时为 $100^\circ$，在内部时为 $40^\circ$。
+  - id: q_ch04_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 度分秒换算
+    source: 数理图鉴精选
+    legacyId: ch04-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 计算 $90^\circ - 32^\circ 25'$ 的结果是（  ）
+    options:
+      - key: A
+        content: $58^\circ 35'$
+      - key: B
+        content: $57^\circ 35'$
+      - key: C
+        content: $57^\circ 75'$
+      - key: D
+        content: $58^\circ 75'$
+    answer: B
+    explanation: $90^\circ = 89^\circ 60'$，相减得 $(89-32)^\circ (60-25)' = 57^\circ 35'$。
+  - id: q_ch04_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 余角与补角方程
+    source: 数理图鉴精选
+    legacyId: ch04-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 一个角的补角比它的余角的 $3$ 倍少 $10^\circ$，则这个角的度数为（  ）
+    options:
+      - key: A
+        content: $35^\circ$
+      - key: B
+        content: $40^\circ$
+      - key: C
+        content: $45^\circ$
+      - key: D
+        content: $50^\circ$
+    answer: B
+    explanation: 设角为 $x$，则 $180 - x = 3(90 - x) - 10 \Rightarrow 180 - x = 260 - 3x \Rightarrow 2x = 80 \Rightarrow x = 40^\circ$。
+  - id: q_ch04_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 双中点线段分类
+    source: 数理图鉴精选
+    legacyId: ch04-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 直线上顺次或非顺次有三点 $A, B, C$，已知 $AB = 10, BC = 4$，$M, N$ 分别是 $AB, BC$ 的中点，则 $MN$ 的长为（  ）
+    options:
+      - key: A
+        content: $7$
+      - key: B
+        content: $3$
+      - key: C
+        content: $7$ 或 $3$
+      - key: D
+        content: $5$ 或 $2$
+    answer: C
+    explanation: $BM = 5, BN = 2$。若 $C$ 在 $AB$ 延长线上则 $MN = 5 + 2 = 7$；若 $C$ 在线段 $AB$ 上则 $MN = 5 - 2 = 3$。
+  - id: q_ch04_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 时钟夹角问题
+    source: 数理图鉴精选
+    legacyId: ch04-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 上午 $8$ 点 $30$ 分时，钟面上时针与分针所成的较小夹角为（  ）
+    options:
+      - key: A
+        content: $60^\circ$
+      - key: B
+        content: $75^\circ$
+      - key: C
+        content: $80^\circ$
+      - key: D
+        content: $90^\circ$
+    answer: B
+    explanation: 分针指在 $6$ 处（$180^\circ$），时针从 $8$ 处再走半格（$8 \times 30^\circ + 30 \times 0.5^\circ = 255^\circ$），夹角 $=
+      255^\circ - 180^\circ = 75^\circ$。
+  - id: q_ch04_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 双角平分线定值
+    source: 数理图鉴精选
+    legacyId: ch04-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知射线 $OC$ 在 $\angle AOB$ 外部（$\angle AOB + \angle BOC < 180^\circ$），$OM, ON$ 分别平分 $\angle AOC$ 和 $\angle BOC$。若
+      $\angle AOB = 84^\circ$，则 $\angle MON =$（  ）
+    options:
+      - key: A
+        content: $42^\circ$
+      - key: B
+        content: $48^\circ$
+      - key: C
+        content: $36^\circ$
+      - key: D
+        content: 随 $\angle BOC$ 变化
+    answer: A
+    explanation: $\angle MON = \angle MOC - \angle NOC = \frac{1}{2}\angle AOC - \frac{1}{2}\angle BOC = \frac{1}{2}(\angle
+      AOC - \angle BOC) = \frac{1}{2}\angle AOB = 42^\circ$！
+  - id: q_ch04_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 正方体展开图对面
+    source: 数理图鉴分册验收
+    legacyId: 7a-10
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在正方体的表面展开图中，若“数”与“学”处于“Z 字形”两端，且“好”与“玩”隔着一格共线，则它们分别是（  ）
+    options:
+      - key: A
+        content: 相对面，相邻面
+      - key: B
+        content: 相邻面，相对面
+      - key: C
+        content: 都是相对面
+      - key: D
+        content: 都是相邻面
+    answer: C
+    explanation: 正方体展开图找对面口诀：“相间（隔一格）、Z 端是对面”！因此两对都是相对面。
+  - id: q_ch04_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 线段动点中点规律
+    source: 数理图鉴分册验收
+    legacyId: 7a-11
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知线段 $AB = 16$，点 $C$ 为直线 $AB$ 上一点且 $BC = 6$，$M$ 是 $AC$ 中点，则 $BM$ 的长为（  ）
+    options:
+      - key: A
+        content: $5$
+      - key: B
+        content: $11$
+      - key: C
+        content: $5$ 或 $11$
+      - key: D
+        content: $8$ 或 $11$
+    answer: C
+    explanation: 若 $C$ 在线段 $AB$ 上，$AC = 10 \Rightarrow AM = 5 \Rightarrow BM = 16 - 5 = 11$；若 $C$ 在 $AB$ 延长线上，$AC = 22
+      \Rightarrow AM = 11 \Rightarrow BM = 16 - 11 = 5$！
+  - id: q_ch04_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 旋转三角板角度
+    source: 数理图鉴分册验收
+    legacyId: 7a-12
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 将一副直角三角板的直角顶点 $O$ 重合摆放在一起，若 $\angle AOD = 148^\circ$（最大角），则两三角板重叠角 $\angle BOC$ 的度数为（  ）
+    options:
+      - key: A
+        content: $32^\circ$
+      - key: B
+        content: $42^\circ$
+      - key: C
+        content: $58^\circ$
+      - key: D
+        content: $22^\circ$
+    answer: A
+    explanation: 由容斥原理 $\angle AOD + \angle BOC = 90^\circ + 90^\circ = 180^\circ$，故 $\angle BOC = 180^\circ - 148^\circ =
+      32^\circ$！

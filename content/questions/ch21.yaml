@@ -1,0 +1,227 @@
+# 第 21 章：一元二次方程（9a）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch21
+bookId: 9a
+chapterTitle: 一元二次方程
+questions:
+  - id: q_ch21_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 判别式与a≠0双锁
+    source: 数理图鉴精选
+    legacyId: ch21-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 关于 $x$ 的一元二次方程 $kx^2 - 2x - 1 = 0$ 有两个不相等的实数根，则 $k$ 的取值范围是（  ）
+    options:
+      - key: A
+        content: $k > -1$
+      - key: B
+        content: $k > -1$ 且 $k \ne 0$
+      - key: C
+        content: $k \ge -1$
+      - key: D
+        content: $k < 1$ 且 $k \ne 0$
+    answer: B
+    explanation: $\Delta = 4 + 4k > 0 \Rightarrow k > -1$，且题干明确是“一元二次方程”，必有 $k \ne 0$！
+  - id: q_ch21_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 防丢根规范解法
+    source: 数理图鉴精选
+    legacyId: ch21-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 一元二次方程 $x(x - 3) = x - 3$ 的根是（  ）
+    options:
+      - key: A
+        content: $x = 1$
+      - key: B
+        content: $x = 3$
+      - key: C
+        content: $x_1 = 3, x_2 = 1$
+      - key: D
+        content: $x_1 = 3, x_2 = 0$
+    answer: C
+    explanation: 移项提公因式 $(x - 3)(x - 1) = 0$，得 $x_1 = 3, x_2 = 1$（切忌两边同除 $x - 3$）。
+  - id: q_ch21_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 连续增长率模型
+    source: 数理图鉴精选
+    legacyId: ch21-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 某商品原价 $100$ 元，连续两次降价相同百分率 $x$ 后售价为 $81$ 元，则每次降价的百分率 $x$ 为（  ）
+    options:
+      - key: A
+        content: $9.5\%$
+      - key: B
+        content: $10\%$
+      - key: C
+        content: $19\%$
+      - key: D
+        content: $20\%$
+    answer: B
+    explanation: 列方程 $100(1 - x)^2 = 81 \Rightarrow 1 - x = 0.9$（舍去负解），得 $x = 10\%$。
+  - id: q_ch21_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 韦达定理+判别式检验
+    source: 数理图鉴精选
+    legacyId: ch21-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知关于 $x$ 的方程 $x^2 - 2mx + m^2 - 1 = 0$ 的两根为 $x_1, x_2$，若 $x_1^2 + x_2^2 = 10$，则 $m$ 的值为（  ）
+    options:
+      - key: A
+        content: $\pm 2$
+      - key: B
+        content: $2$
+      - key: C
+        content: $-2$
+      - key: D
+        content: $\pm\sqrt{6}$
+    answer: A
+    explanation: $\Delta = 4 > 0$ 恒有两根；$x_1 + x_2 = 2m, x_1x_2 = m^2 - 1$，则 $(2m)^2 - 2(m^2 - 1) = 10 \Rightarrow 2m^2 = 8
+      \Rightarrow m = \pm 2$。
+  - id: q_ch21_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - “方程”与“二次方程”一字之差
+    source: 数理图鉴精选
+    legacyId: ch21-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若关于 $x$ 的**方程** $(k - 2)x^2 - 2x + 1 = 0$ 有实数根，则 $k$ 的取值范围是（  ）
+    options:
+      - key: A
+        content: $k \le 3$ 且 $k \ne 2$
+      - key: B
+        content: $k \le 3$
+      - key: C
+        content: $k < 3$ 且 $k \ne 2$
+      - key: D
+        content: $k \ge 3$
+    answer: B
+    explanation: 注意题干只说“方程”没说“一元二次方程”！当 $k = 2$ 时退化为 $-2x + 1 = 0$ 也有实根；当 $k \ne 2$ 时 $\Delta = 4 - 4(k-2) \ge 0 \Rightarrow
+      k \le 3$。合并得 $k \le 3$！
+  - id: q_ch21_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 方程降次整体求值
+    source: 数理图鉴精选
+    legacyId: ch21-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若 $\alpha$ 是方程 $x^2 - 3x - 1 = 0$ 的一个根，则代数式 $\alpha^3 - 2\alpha^2 - 4\alpha + 5$ 的值为（  ）
+    options:
+      - key: A
+        content: $4$
+      - key: B
+        content: $5$
+      - key: C
+        content: $6$
+      - key: D
+        content: $7$
+    answer: C
+    explanation: 由 $\alpha^2 = 3\alpha + 1$ 降次：$\alpha^3 - 2\alpha^2 - 4\alpha + 5 = \alpha(3\alpha+1) - 2\alpha^2 - 4\alpha
+      + 5 = \alpha^2 - 3\alpha + 5 = 1 + 5 = 6$！
+  - id: q_ch21_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 配方法与最值
+    source: 数理图鉴分册验收
+    legacyId: 9a-01
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 无论 $x$ 取何实数，代数式 $x^2 - 6x + 11$ 的值总是（  ）
+    options:
+      - key: A
+        content: 大于或等于 $2$
+      - key: B
+        content: 大于或等于 $11$
+      - key: C
+        content: 小于或等于 $2$
+      - key: D
+        content: 正负不确定
+    answer: A
+    explanation: 配方得 $(x - 3)^2 + 2 \ge 2$，恒大于或等于 $2$。
+  - id: q_ch21_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 一元二次方程与等腰三边
+    source: 数理图鉴分册验收
+    legacyId: 9a-02
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 等腰三角形的两边长分别是方程 $x^2 - 7x + 10 = 0$ 的两根，则该三角形的周长是（  ）
+    options:
+      - key: A
+        content: $9$
+      - key: B
+        content: $12$
+      - key: C
+        content: $9$ 或 $12$
+      - key: D
+        content: $14$
+    answer: B
+    explanation: 解得两根 $2$ 和 $5$。若三边为 $2, 2, 5$ 则 $2 + 2 < 5$ 不合三边关系舍去！故只能为 $5, 5, 2$，周长为 $12$！
+  - id: q_ch21_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 韦达定理必须验判别式
+    source: 数理图鉴分册验收
+    legacyId: 9a-03
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若关于 $x$ 的方程 $x^2 - 2kx + k^2 - 2k = 0$ 有两个实数根 $x_1, x_2$ 且 $x_1^2 + x_2^2 = 16$，则 $k$ 的值为（  ）
+    options:
+      - key: A
+        content: $2$ 或 $-4$
+      - key: B
+        content: $2$
+      - key: C
+        content: $-4$
+      - key: D
+        content: $4$
+    answer: B
+    explanation: 先锁 $\Delta = 4k^2 - 4(k^2 - 2k) = 8k \ge 0 \Rightarrow k \ge 0$！再由韦达定理 $2k^2 + 4k = 16 \Rightarrow (k -
+      2)(k + 4) = 0$，得 $k = 2$ 或 $-4$；因 $k \ge 0$ 舍去 $-4$，故唯一解 $k = 2$！

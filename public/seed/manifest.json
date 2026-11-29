@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "contentHash": "d2288652742708ac4e5aa587f8982419f1c54c431d79d256e15cc757b56b11f5",
+  "publishedAt": "2026-11-29T05:31:10.985Z",
+  "totalQuestions": 258,
+  "publishedQuestions": 258,
+  "totalPapers": 6,
+  "full": {
+    "url": "releases/r1/content.db.gz",
+    "sha256": "73b82a0e3761ab9e9656e61615cecc724518e014c005a84a75e3327198ac4399",
+    "sizeBytes": 91287
+  },
+  "fullUncompressedSha256": "18146fdb893c10b68ae93f821eb44c6f8ddcc31ab6086b5524ddf0a7967d6ffa",
+  "deltas": [],
+  "assets": []
+}

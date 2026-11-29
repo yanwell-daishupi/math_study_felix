@@ -1,0 +1,225 @@
+# 第 24 章：圆（9a）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch24
+bookId: 9a
+chapterTitle: 圆
+questions:
+  - id: q_ch24_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 一弦对两弧双解
+    source: 数理图鉴精选
+    legacyId: ch24-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\odot O$ 中，弦 $AB$ 等于半径，则弦 $AB$ 所对的圆周角为（  ）
+    options:
+      - key: A
+        content: $30^\circ$
+      - key: B
+        content: $60^\circ$
+      - key: C
+        content: $30^\circ$ 或 $150^\circ$
+      - key: D
+        content: $60^\circ$ 或 $120^\circ$
+    answer: C
+    explanation: 弦长等于半径得圆心角 $60^\circ$，优弧对 $30^\circ$、劣弧对 $150^\circ$！
+  - id: q_ch24_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 圆内接四边形
+    source: 数理图鉴精选
+    legacyId: ch24-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 四边形 $ABCD$ 内接于 $\odot O$，若 $\angle BOD = 130^\circ$（劣弧 $BD$ 所对圆心角），则 $\angle BCD$ 的度数是（  ）
+    options:
+      - key: A
+        content: $65^\circ$
+      - key: B
+        content: $115^\circ$
+      - key: C
+        content: $130^\circ$
+      - key: D
+        content: $50^\circ$
+    answer: B
+    explanation: 优弧上圆周角 $\angle A = 65^\circ$，由圆内接四边形对角互补得 $\angle BCD = 180^\circ - 65^\circ = 115^\circ$。
+  - id: q_ch24_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 圆锥侧面积
+    source: 数理图鉴精选
+    legacyId: ch24-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知圆锥底面半径为 $3$，高为 $4$，则这个圆锥的侧面积为（  ）
+    options:
+      - key: A
+        content: $12\pi$
+      - key: B
+        content: $15\pi$
+      - key: C
+        content: $20\pi$
+      - key: D
+        content: $24\pi$
+    answer: B
+    explanation: 母线 $l = \sqrt{3^2 + 4^2} = 5$，侧面积 $S = \pi r l = \pi \times 3 \times 5 = 15\pi$。
+  - id: q_ch24_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 平行双弦同异侧分类
+    source: 数理图鉴精选
+    legacyId: ch24-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在半径为 $5$ 的 $\odot O$ 中，两条平行弦的长分别为 $6$ 和 $8$，则这两条平行弦之间的距离是（  ）
+    options:
+      - key: A
+        content: $7$
+      - key: B
+        content: $1$
+      - key: C
+        content: $7$ 或 $1$
+      - key: D
+        content: $4$ 或 $3$
+    answer: C
+    explanation: 由垂径定理，两弦弦心距分别为 $4$ 和 $3$。在圆心异侧时距离 $= 4 + 3 = 7$；在圆心同侧时距离 $= 4 - 3 = 1$！
+  - id: q_ch24_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 三角形内切圆半径
+    source: 数理图鉴精选
+    legacyId: ch24-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 直角三角形两直角边分别为 $6$ 和 $8$，则它的内切圆半径 $r$ 与外接圆半径 $R$ 之比是（  ）
+    options:
+      - key: A
+        content: "$1 : 5$"
+      - key: B
+        content: "$2 : 5$"
+      - key: C
+        content: "$3 : 5$"
+      - key: D
+        content: "$2 : 3$"
+    answer: B
+    explanation: "斜边 $c = 10$，外接圆半径 $R = \\frac{10}{2} = 5$；内切圆半径 $r = \\frac{a+b-c}{2} = \\frac{6+8-10}{2} = 2$，故 $r : R = 2 : 5$！"
+  - id: q_ch24_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 定弦定角隐圆最值
+    source: 数理图鉴精选
+    legacyId: ch24-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\text{Rt}\triangle ABC$ 中，$\angle ACB = 90^\circ, AC = 6, BC = 8$，点 $P$ 满足 $\angle APB = 90^\circ$ 且与 $C$ 在
+      $AB$ 同侧，则 $CP$ 的最大值为（  ）
+    options:
+      - key: A
+        content: $5$
+      - key: B
+        content: $8$
+      - key: C
+        content: $10$
+      - key: D
+        content: $6$
+    answer: C
+    explanation: 因 $\angle APB = \angle ACB = 90^\circ$，点 $P$ 和 $C$ 均在以 $AB$ 为直径的圆上！圆内最长弦为直径 $AB = 10$，故 $CP_{\max} = 10$！
+  - id: q_ch24_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 切线性质与角度
+    source: 数理图鉴分册验收
+    legacyId: 9a-10
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: $PA, PB$ 是 $\odot O$ 的两条切线，$A, B$ 为切点。若 $\angle P = 50^\circ$，点 $C$ 是优弧 $AB$ 上一点，则 $\angle ACB =$（  ）
+    options:
+      - key: A
+        content: $50^\circ$
+      - key: B
+        content: $65^\circ$
+      - key: C
+        content: $130^\circ$
+      - key: D
+        content: $115^\circ$
+    answer: B
+    explanation: 切线垂直半径得 $\angle AOB = 180^\circ - 50^\circ = 130^\circ$，优弧圆周角 $\angle ACB = \frac{1}{2}\angle AOB = 65^\circ$！
+  - id: q_ch24_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 垂径定理拱桥问题
+    source: 数理图鉴分册验收
+    legacyId: 9a-11
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 一座圆弧形拱桥，跨度（弦长）$AB = 16\text{ m}$，拱高 $4\text{ m}$，则这座拱桥所在圆的半径为（  ）
+    options:
+      - key: A
+        content: $8\text{ m}$
+      - key: B
+        content: $10\text{ m}$
+      - key: C
+        content: $12\text{ m}$
+      - key: D
+        content: $9\text{ m}$
+    answer: B
+    explanation: 设半径为 $R$，由垂径定理列勾股方程 $R^2 = 8^2 + (R - 4)^2 \Rightarrow 8R = 80 \Rightarrow R = 10\text{ m}$！
+  - id: q_ch24_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 扇形与弓形面积
+    source: 数理图鉴分册验收
+    legacyId: 9a-12
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在半径为 $6$ 的圆中，圆心角为 $120^\circ$ 的扇形面积减去对应三角形面积（即弓形面积）为（  ）
+    options:
+      - key: A
+        content: $12\pi - 9\sqrt{3}$
+      - key: B
+        content: $12\pi - 18\sqrt{3}$
+      - key: C
+        content: $6\pi - 9\sqrt{3}$
+      - key: D
+        content: $12\pi - 9$
+    answer: A
+    explanation: 扇形面积 $= \frac{120}{360}\pi \cdot 6^2 = 12\pi$；顶角 $120^\circ$、腰 $6$ 的等腰三角形高 $3$、底 $6\sqrt{3}$，面积 $=
+      9\sqrt{3}$，故弓形 $= 12\pi - 9\sqrt{3}$。

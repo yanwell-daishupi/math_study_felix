@@ -1,0 +1,223 @@
+# 第 14 章：整式的乘法与因式分解（8a）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch14
+bookId: 8a
+chapterTitle: 整式的乘法与因式分解
+questions:
+  - id: q_ch14_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 完全平方知二求二
+    source: 数理图鉴精选
+    legacyId: ch14-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若 $x + y = 5, xy = 3$，则 $x^2 + y^2$ 的值为（  ）
+    options:
+      - key: A
+        content: $25$
+      - key: B
+        content: $22$
+      - key: C
+        content: $19$
+      - key: D
+        content: $16$
+    answer: C
+    explanation: $x^2 + y^2 = (x + y)^2 - 2xy = 25 - 6 = 19$。
+  - id: q_ch14_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 因式分解彻底性
+    source: 数理图鉴精选
+    legacyId: ch14-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 把多项式 $2x^3 - 8x$ 分解因式，最终结果正确的是（  ）
+    options:
+      - key: A
+        content: $2x(x^2 - 4)$
+      - key: B
+        content: $2(x^3 - 4x)$
+      - key: C
+        content: $2x(x + 2)(x - 2)$
+      - key: D
+        content: $x(2x + 4)(x - 2)$
+    answer: C
+    explanation: 先提公因式 $2x$ 得 $2x(x^2 - 4)$，再套平方差公式彻底分解为 $2x(x + 2)(x - 2)$。
+  - id: q_ch14_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 幂的逆运算
+    source: 数理图鉴精选
+    legacyId: ch14-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知 $a^m = 3, a^n = 2$，则 $a^{2m - n}$ 的值为（  ）
+    options:
+      - key: A
+        content: $3$
+      - key: B
+        content: $\frac{9}{2}$
+      - key: C
+        content: $\frac{3}{2}$
+      - key: D
+        content: $7$
+    answer: B
+    explanation: $a^{2m - n} = \frac{(a^m)^2}{a^n} = \frac{3^2}{2} = \frac{9}{2}$。
+  - id: q_ch14_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 完全平方式双解求参
+    source: 数理图鉴精选
+    legacyId: ch14-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若多项式 $4x^2 + (m - 1)x + 9$ 是一个完全平方式，则 $m$ 的值为（  ）
+    options:
+      - key: A
+        content: $13$
+      - key: B
+        content: $-11$
+      - key: C
+        content: $13$ 或 $-11$
+      - key: D
+        content: $7$ 或 $-5$
+    answer: C
+    explanation: 中间项系数可正可负！$m - 1 = \pm 2 \times 2 \times 3 = \pm 12$，解得 $m = 13$ 或 $m = -11$。
+  - id: q_ch14_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 配方法非负求值
+    source: 数理图鉴精选
+    legacyId: ch14-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知实数 $a, b$ 满足 $a^2 + b^2 - 4a + 6b + 13 = 0$，则 $a + b$ 的值为（  ）
+    options:
+      - key: A
+        content: $1$
+      - key: B
+        content: $-1$
+      - key: C
+        content: $5$
+      - key: D
+        content: $-5$
+    answer: B
+    explanation: 拆 $13 = 4 + 9$ 配方得 $(a - 2)^2 + (b + 3)^2 = 0$，故 $a = 2, b = -3$，$a + b = -1$。
+  - id: q_ch14_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 倒数完全平方变形
+    source: 数理图鉴精选
+    legacyId: ch14-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知 $x - \frac{1}{x} = 3$，则 $x^2 + \frac{1}{x^2}$ 的值为（  ）
+    options:
+      - key: A
+        content: $7$
+      - key: B
+        content: $9$
+      - key: C
+        content: $11$
+      - key: D
+        content: $13$
+    answer: C
+    explanation: 两边平方得 $x^2 - 2 + \frac{1}{x^2} = 9$，故 $x^2 + \frac{1}{x^2} = 9 + 2 = 11$！
+  - id: q_ch14_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 乘法公式展开不含某项
+    source: 数理图鉴分册验收
+    legacyId: 8a-10
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若 $(x + a)(x^2 - 2x + 3)$ 的展开式中不含 $x^2$ 项，则 $a$ 的值为（  ）
+    options:
+      - key: A
+        content: $2$
+      - key: B
+        content: $-2$
+      - key: C
+        content: $3$
+      - key: D
+        content: $-3$
+    answer: A
+    explanation: 展开中 $x^2$ 项系数为 $a - 2$，令 $a - 2 = 0$ 得 $a = 2$。
+  - id: q_ch14_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 分组分解因式
+    source: 数理图鉴分册验收
+    legacyId: 8a-11
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 把 $a^2 - b^2 + 2b - 1$ 因式分解，结果正确的是（  ）
+    options:
+      - key: A
+        content: $(a + b - 1)(a - b + 1)$
+      - key: B
+        content: $(a + b + 1)(a - b - 1)$
+      - key: C
+        content: $(a + b - 1)(a - b - 1)$
+      - key: D
+        content: $(a - b + 1)^2$
+    answer: A
+    explanation: 后三项添负括号配完全平方：$a^2 - (b - 1)^2 = (a + b - 1)(a - b + 1)$！
+  - id: q_ch14_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 连续平方差巧算
+    source: 数理图鉴分册验收
+    legacyId: 8a-12
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 计算 $(2 + 1)(2^2 + 1)(2^4 + 1)(2^8 + 1) + 1$ 的结果是（  ）
+    options:
+      - key: A
+        content: $2^{16}$
+      - key: B
+        content: $2^{16} - 1$
+      - key: C
+        content: $2^{32}$
+      - key: D
+        content: $2^{15}$
+    answer: A
+    explanation: 最前面乘以 $(2 - 1) = 1$，连续套用平方差公式得 $(2^{16} - 1) + 1 = 2^{16}$！

@@ -1,0 +1,227 @@
+# 第 26 章：反比例函数（9b）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch26
+bookId: 9b
+chapterTitle: 反比例函数
+questions:
+  - id: q_ch26_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 跨象限比大小陷阱
+    source: 数理图鉴精选
+    legacyId: ch26-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 点 $A(-3, y_1), B(-1, y_2), C(2, y_3)$ 都在 $y = -\frac{4}{x}$ 的图像上，则大小关系为（  ）
+    options:
+      - key: A
+        content: $y_1 < y_2 < y_3$
+      - key: B
+        content: $y_3 < y_1 < y_2$
+      - key: C
+        content: $y_2 < y_1 < y_3$
+      - key: D
+        content: $y_3 < y_2 < y_1$
+    answer: B
+    explanation: $k = -4 < 0$ 在二、四象限。$C$ 在第四象限 $y_3 < 0$ 最小；$A, B$ 在第二象限递增得 $0 < y_1 < y_2$，故 $y_3 < y_1 < y_2$。
+  - id: q_ch26_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 由面积定k的正负
+    source: 数理图鉴精选
+    legacyId: ch26-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 点 $P$ 在第二象限的反比例函数 $y = \frac{k}{x}$ 图像上，过 $P$ 作 $PA \perp x$ 轴于 $A$，若 $S_{\triangle POA} = 3$，则 $k$ 的值为（  ）
+    options:
+      - key: A
+        content: $6$
+      - key: B
+        content: $-6$
+      - key: C
+        content: $3$
+      - key: D
+        content: $-3$
+    answer: B
+    explanation: $\frac{1}{2}|k| = 3 \Rightarrow |k| = 6$；又在第二象限 $k < 0$，故 $k = -6$！
+  - id: q_ch26_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 对称交点坐标
+    source: 数理图鉴精选
+    legacyId: ch26-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 正比例函数 $y = 2x$ 与反比例函数 $y = \frac{8}{x}$ 交于 $A, B$ 两点，若 $A$ 点坐标为 $(2, 4)$，则 $B$ 点坐标为（  ）
+    options:
+      - key: A
+        content: $(-2, 4)$
+      - key: B
+        content: $(2, -4)$
+      - key: C
+        content: $(-2, -4)$
+      - key: D
+        content: $(-4, -2)$
+    answer: C
+    explanation: 两函数均关于原点中心对称，故两交点必关于原点对称，得 $B(-2, -4)$。
+  - id: q_ch26_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 反比例不等式被0截断
+    source: 数理图鉴精选
+    legacyId: ch26-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 直线 $y = x + 1$ 与双曲线 $y = \frac{2}{x}$ 交于 $A(-2, -1)$ 和 $B(1, 2)$，则不等式 $x + 1 > \frac{2}{x}$ 的解集是（  ）
+    options:
+      - key: A
+        content: $x > 1$
+      - key: B
+        content: $-2 < x < 1$
+      - key: C
+        content: $-2 < x < 0$ 或 $x > 1$
+      - key: D
+        content: $x < -2$ 或 $0 < x < 1$
+    answer: C
+    explanation: 找直线在双曲线**上方**的区域，切记被 $y$ 轴（$x = 0$）断开：左侧是 $-2 < x < 0$，右侧是 $x > 1$！
+  - id: q_ch26_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 双曲线与双面积差模型
+    source: 数理图鉴精选
+    legacyId: ch26-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 点 $A$ 在 $y = \frac{2}{x}\ (x>0)$ 上，点 $B$ 在 $y = \frac{k}{x}\ (x>0)$ 上，且 $AB \parallel x$ 轴。若 $S_{\triangle OAB} =
+      3$，则 $k$ 的值为（  ）
+    options:
+      - key: A
+        content: $8$
+      - key: B
+        content: $5$
+      - key: C
+        content: $8$ 或 $-4$
+      - key: D
+        content: $4$
+    answer: A
+    explanation: 同高底在平行于 $x$ 轴直线上：$S_{\triangle OAB} = \frac{1}{2}|k - 2| = 3$；因 $B$ 在第一象限 $k > 0$，故 $k - 2 = 6 \Rightarrow k = 8$。
+  - id: q_ch26_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 跨零点取值范围陷阱
+    source: 数理图鉴精选
+    legacyId: ch26-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 对于反比例函数 $y = \frac{6}{x}$，当 $-3 \le x \le 2$ 且 $x \ne 0$ 时，$y$ 的取值范围是（  ）
+    options:
+      - key: A
+        content: $-2 \le y \le 3$
+      - key: B
+        content: $y \le -2$ 或 $y \ge 3$
+      - key: C
+        content: $y \ge -2$ 或 $y \le 3$
+      - key: D
+        content: $-3 \le y \le 2$
+    answer: B
+    explanation: 分两段：当 $-3 \le x < 0$ 时 $y \le -2$；当 $0 < x \le 2$ 时 $y \ge 3$！切不可写成 $-2 \le y \le 3$！
+  - id: q_ch26_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 一次与反比例图像同屏辨析
+    source: 数理图鉴分册验收
+    legacyId: 9b-01
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 若 $k < 0$，则函数 $y = kx - k$ 与 $y = \frac{k}{x}$ 在同一坐标系中的图像特征是（  ）
+    options:
+      - key: A
+        content: 直线过一二四象限，双曲线在二四象限
+      - key: B
+        content: 直线过一三四象限，双曲线在二四象限
+      - key: C
+        content: 直线过一二三象限，双曲线在一三象限
+      - key: D
+        content: 直线过二三四象限，双曲线在二四象限
+    answer: A
+    explanation: $k < 0$ 则双曲线在二、四象限；直线斜率 $k < 0$、截距 $-k > 0$，故过一、二、四象限！
+  - id: q_ch26_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 反比例与正比例面积模型
+    source: 数理图鉴分册验收
+    legacyId: 9b-02
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 正比例函数 $y = x$ 与反比例函数 $y = \frac{4}{x}$ 交于 $A, B$ 两点，过 $A$ 作 $AC \perp x$ 轴于 $C$，连接 $BC$，则 $\triangle ABC$ 的面积为（  ）
+    options:
+      - key: A
+        content: $2$
+      - key: B
+        content: $4$
+      - key: C
+        content: $8$
+      - key: D
+        content: $6$
+    answer: B
+    explanation: 因 $O$ 是 $AB$ 中点，$S_{\triangle BOC} = S_{\triangle AOC} = \frac{1}{2}|k| = 2$，故 $S_{\triangle ABC} = |k| = 4$！
+  - id: q_ch26_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 双曲线与平行四边形面积
+    source: 数理图鉴分册验收
+    legacyId: 9b-03
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 平行四边形 $OABC$ 的顶点 $O$ 为原点，$A$ 在 $x$ 轴正半轴，反比例函数 $y = \frac{k}{x}\ (x > 0)$ 经过点 $C$ 与 $AB$ 的中点 $D$。若
+      $S_{\text{平行四边形}OABC} = 12$，则 $k$ 的值为（  ）
+    options:
+      - key: A
+        content: $4$
+      - key: B
+        content: $6$
+      - key: C
+        content: $8$
+      - key: D
+        content: $3$
+    answer: C
+    explanation: 设 $C(a, \frac{k}{a}), A(m, 0)$，则 $B(m+a, \frac{k}{a})$，$AB$ 中点 $D(m + \frac{a}{2}, \frac{k}{2a})$ 在曲线上，得
+      $(m + \frac{a}{2})\frac{k}{2a} = k \Rightarrow m = \frac{3}{2}a$！平行四边形面积 $= m \cdot \frac{k}{a} = \frac{3}{2}k =
+      12 \Rightarrow k = 8$！

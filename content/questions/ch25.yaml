@@ -1,0 +1,224 @@
+# 第 25 章：概率初步（9a）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch25
+bookId: 9a
+chapterTitle: 概率初步
+questions:
+  - id: q_ch25_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 不放回摸球概率
+    source: 数理图鉴精选
+    legacyId: ch25-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 不透明袋中有 $2$ 个红球和 $1$ 个白球，一次性摸出 $2$ 个球，摸到“一红一白”的概率是（  ）
+    options:
+      - key: A
+        content: $\frac{1}{3}$
+      - key: B
+        content: $\frac{1}{2}$
+      - key: C
+        content: $\frac{2}{3}$
+      - key: D
+        content: $\frac{4}{9}$
+    answer: C
+    explanation: 编号红1、红2、白，不放回摸两球共 $6$ 种等可能结果，其中一红一白有 $4$ 种，概率为 $\frac{4}{6} = \frac{2}{3}$。
+  - id: q_ch25_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 区分相同物体等可能
+    source: 数理图鉴精选
+    legacyId: ch25-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 同时抛掷两枚质地均匀的硬币，恰好出现“一正一反”的概率是（  ）
+    options:
+      - key: A
+        content: $\frac{1}{3}$
+      - key: B
+        content: $\frac{1}{2}$
+      - key: C
+        content: $\frac{1}{4}$
+      - key: D
+        content: $\frac{2}{3}$
+    answer: B
+    explanation: 四类等可能结果：(正,正)、(正,反)、(反,正)、(反,反)，一正一反占 $2$ 种，概率为 $\frac{1}{2}$。
+  - id: q_ch25_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 频率估计数量
+    source: 数理图鉴精选
+    legacyId: ch25-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 袋中装有 $6$ 个白球和若干黑球，大量重复摸球试验发现摸到白球的频率稳定在 $0.3$ 附近，估计袋中黑球约有（  ）
+    options:
+      - key: A
+        content: $12$ 个
+      - key: B
+        content: $14$ 个
+      - key: C
+        content: $18$ 个
+      - key: D
+        content: $20$ 个
+    answer: B
+    explanation: 总数约 $6 \div 0.3 = 20$ 个，故黑球约 $20 - 6 = 14$ 个。
+  - id: q_ch25_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 两骰子点数之和
+    source: 数理图鉴精选
+    legacyId: ch25-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 同时掷两枚质地均匀的骰子，朝上的两个点数之和为 $7$ 的概率是（  ）
+    options:
+      - key: A
+        content: $\frac{1}{9}$
+      - key: B
+        content: $\frac{1}{6}$
+      - key: C
+        content: $\frac{5}{36}$
+      - key: D
+        content: $\frac{7}{36}$
+    answer: B
+    explanation: 总结果 $36$ 种，和为 $7$ 有 $(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)$ 共 $6$ 种，概率 $= \frac{6}{36} = \frac{1}{6}$。
+  - id: q_ch25_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 概率与方程实根综合
+    source: 数理图鉴精选
+    legacyId: ch25-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 从 $-1, 0, 1, 2$ 中随机选一个数记作 $m$，使关于 $x$ 的方程 $x^2 - 2x + m = 0$ 有实数根的概率是（  ）
+    options:
+      - key: A
+        content: $\frac{1}{4}$
+      - key: B
+        content: $\frac{1}{2}$
+      - key: C
+        content: $\frac{3}{4}$
+      - key: D
+        content: $1$
+    answer: C
+    explanation: 由 $\Delta = 4 - 4m \ge 0$ 得 $m \le 1$，满足条件的数有 $-1, 0, 1$ 共 $3$ 个，概率为 $\frac{3}{4}$。
+  - id: q_ch25_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 放回与不放回对比
+    source: 数理图鉴精选
+    legacyId: ch25-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 从标有 $1, 2, 3, 4$ 的四张卡片中随机抽取两张（不放回），两张数字之和为偶数的概率是（  ）
+    options:
+      - key: A
+        content: $\frac{1}{2}$
+      - key: B
+        content: $\frac{1}{3}$
+      - key: C
+        content: $\frac{2}{3}$
+      - key: D
+        content: $\frac{3}{8}$
+    answer: B
+    explanation: 不放回共 $4 \times 3 = 12$ 种结果；和为偶数需“两奇”(1,3),(3,1) 或“两偶”(2,4),(4,2) 共 $4$ 种，概率 $= \frac{4}{12} =
+      \frac{1}{3}$！（若是放回才是 $\frac{1}{2}$）
+  - id: q_ch25_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 事件类型与概率范围
+    source: 数理图鉴分册验收
+    legacyId: 9a-13
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 下列说法正确的是（  ）
+    options:
+      - key: A
+        content: 中奖率为 $1\%$ 的彩票买 $100$ 张必中奖
+      - key: B
+        content: 掷一枚硬币连续 $5$ 次正面后，第 $6$ 次反面概率大于 $0.5$
+      - key: C
+        content: “任意画一个三角形，其内角和是 $360^\circ$”是不可能事件，概率为 $0$
+      - key: D
+        content: 某事件发生频率是 $0.48$，说明其概率一定等于 $0.48$
+    answer: C
+    explanation: 独立随机事件互不影响（排除 A、B）；频率只是概率的近似估计（排除 D）；三角形内角和恒为 $180^\circ$，故 C 正确。
+  - id: q_ch25_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 几何概型面积比
+    source: 数理图鉴分册验收
+    legacyId: 9a-14
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在边长为 $2$ 的正方形内有一个内切圆，随机向正方形内投掷一粒豆子，豆子落在圆外的概率为（  ）
+    options:
+      - key: A
+        content: $\frac{\pi}{4}$
+      - key: B
+        content: $1 - \frac{\pi}{4}$
+      - key: C
+        content: $\frac{\pi}{2}$
+      - key: D
+        content: $1 - \frac{\pi}{2}$
+    answer: B
+    explanation: 正方形面积 $4$，内切圆半径 $1$ 面积 $\pi$，故落在圆外概率 $= \frac{4 - \pi}{4} = 1 - \frac{\pi}{4}$！
+  - id: q_ch25_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 树状图三步古典概型
+    source: 数理图鉴分册验收
+    legacyId: 9a-15
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 三名同学随机排成一排照相，甲恰好站在正中间的概率是（  ）
+    options:
+      - key: A
+        content: $\frac{1}{6}$
+      - key: B
+        content: $\frac{1}{3}$
+      - key: C
+        content: $\frac{1}{2}$
+      - key: D
+        content: $\frac{2}{3}$
+    answer: B
+    explanation: 三人全排列共 $6$ 种，甲在中间有“乙甲丙”“丙甲乙”共 $2$ 种，概率 $= \frac{2}{6} = \frac{1}{3}$。

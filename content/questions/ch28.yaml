@@ -1,0 +1,229 @@
+# 第 28 章：锐角三角函数（9b）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch28
+bookId: 9b
+chapterTitle: 锐角三角函数
+questions:
+  - id: q_ch28_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 正弦对边辨识
+    source: 数理图鉴精选
+    legacyId: ch28-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\text{Rt}\triangle ABC$ 中，$\angle C = 90^\circ, AC = 3, BC = 4$，则 $\sin A$ 的值是（  ）
+    options:
+      - key: A
+        content: $\frac{3}{5}$
+      - key: B
+        content: $\frac{4}{5}$
+      - key: C
+        content: $\frac{3}{4}$
+      - key: D
+        content: $\frac{4}{3}$
+    answer: B
+    explanation: 斜边 $AB = 5$，角 $A$ 的对边是 $BC = 4$，故 $\sin A = \frac{4}{5}$。
+  - id: q_ch28_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 坡度是tan非sin
+    source: 数理图鉴精选
+    legacyId: ch28-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: "某斜坡的坡度 $i = 1 : \\sqrt{3}$，一人沿斜坡向上走了 $20$ 米，则他升高的铅直高度是（  ）"
+    options:
+      - key: A
+        content: $10$ 米
+      - key: B
+        content: $10\sqrt{3}$ 米
+      - key: C
+        content: $\frac{20\sqrt{3}}{3}$ 米
+      - key: D
+        content: $5$ 米
+    answer: A
+    explanation: $\tan\alpha = \frac{1}{\sqrt{3}} \Rightarrow \alpha = 30^\circ$，铅直高度 $= 20 \cdot \sin 30^\circ = 10$ 米！
+  - id: q_ch28_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 特殊角混合计算
+    source: 数理图鉴精选
+    legacyId: ch28-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 计算 $2\cos 30^\circ - \tan 60^\circ + \sin 45^\circ \cdot \cos 45^\circ$ 的结果是（  ）
+    options:
+      - key: A
+        content: $\frac{1}{2}$
+      - key: B
+        content: $1$
+      - key: C
+        content: $\sqrt{3} + \frac{1}{2}$
+      - key: D
+        content: $0$
+    answer: A
+    explanation: 原式 $= 2 \times \frac{\sqrt{3}}{2} - \sqrt{3} + \frac{\sqrt{2}}{2} \times \frac{\sqrt{2}}{2} = \sqrt{3} -
+      \sqrt{3} + \frac{1}{2} = \frac{1}{2}$。
+  - id: q_ch28_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 网格构直角求tan
+    source: 数理图鉴精选
+    legacyId: ch28-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在边长为 $1$ 的正方形网格中，$A(0,0), B(2,1), C(1,3)$，则 $\tan \angle BAC$ 的值是（  ）
+    options:
+      - key: A
+        content: $1$
+      - key: B
+        content: $\frac{1}{2}$
+      - key: C
+        content: $2$
+      - key: D
+        content: $\frac{\sqrt{5}}{2}$
+    answer: A
+    explanation: 由勾股定理 $AB^2 = 5, BC^2 = 5, AC^2 = 10$，故 $AB^2 + BC^2 = AC^2$ 即 $\angle ABC = 90^\circ$，且 $AB = BC$，于是 $\tan
+      \angle BAC = \frac{BC}{AB} = 1$！
+  - id: q_ch28_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 斜三角形作高解直角
+    source: 数理图鉴精选
+    legacyId: ch28-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，$\angle B = 45^\circ, \angle C = 60^\circ, AC = 4$，则 $BC$ 的长为（  ）
+    options:
+      - key: A
+        content: $2 + 2\sqrt{3}$
+      - key: B
+        content: $2 + 2\sqrt{2}$
+      - key: C
+        content: $4\sqrt{3}$
+      - key: D
+        content: $2\sqrt{3} + 2\sqrt{6}$
+    answer: A
+    explanation: 作高 $AD \perp BC$，在 $\text{Rt}\triangle ACD$ 中 $CD = 4\cos 60^\circ = 2$，$AD = 4\sin 60^\circ =
+      2\sqrt{3}$；在等腰直角 $\triangle ABD$ 中 $BD = AD = 2\sqrt{3}$，故 $BC = 2 + 2\sqrt{3}$！
+  - id: q_ch28_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 双仰角测高模型
+    source: 数理图鉴精选
+    legacyId: ch28-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在地面点 $A$ 测得塔顶仰角为 $30^\circ$，向塔底直行 $20$ 米到点 $B$ 测得仰角为 $60^\circ$，则塔高为（  ）
+    options:
+      - key: A
+        content: $10$ 米
+      - key: B
+        content: $10\sqrt{3}$ 米
+      - key: C
+        content: $20\sqrt{3}$ 米
+      - key: D
+        content: $15$ 米
+    answer: B
+    explanation: 设塔高 $h$，则 $\frac{h}{\tan 30^\circ} - \frac{h}{\tan 60^\circ} = 20 \Rightarrow (\sqrt{3} -
+      \frac{\sqrt{3}}{3})h = 20 \Rightarrow \frac{2\sqrt{3}}{3}h = 20 \Rightarrow h = 10\sqrt{3}$ 米！
+  - id: q_ch28_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 互余角三角函数转化
+    source: 数理图鉴分册验收
+    legacyId: 9b-07
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\text{Rt}\triangle ABC$ 中，$\angle C = 90^\circ$，若 $\sin A = \frac{5}{13}$，则 $\cos B$ 与 $\tan A$ 分别是（  ）
+    options:
+      - key: A
+        content: $\frac{5}{13}, \frac{5}{12}$
+      - key: B
+        content: $\frac{12}{13}, \frac{5}{12}$
+      - key: C
+        content: $\frac{5}{13}, \frac{12}{5}$
+      - key: D
+        content: $\frac{12}{13}, \frac{12}{5}$
+    answer: A
+    explanation: $\cos B = \sin A = \frac{5}{13}$；另一直角边为 $12$，故 $\tan A = \frac{5}{12}$。
+  - id: q_ch28_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 非直角作高与双解
+    source: 数理图鉴分册验收
+    legacyId: 9b-08
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，$AB = 10, AC = 6, \sin B = \frac{3}{5}$，则 $\sin C$ 的值为（  ）
+    options:
+      - key: A
+        content: $1$
+      - key: B
+        content: $\frac{4}{5}$
+      - key: C
+        content: $\frac{3}{5}$
+      - key: D
+        content: $\frac{1}{2}$
+    answer: A
+    explanation: 作高 $AD \perp BC$，则 $AD = AB \cdot \sin B = 10 \times \frac{3}{5} = 6$！恰有 $AD = AC = 6$，说明 $D$ 与 $C$ 重合即
+      $\angle C = 90^\circ$，故 $\sin C = 1$！
+  - id: q_ch28_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 圆周角转移求三角函数
+    source: 数理图鉴分册验收
+    legacyId: 9b-09
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\odot O$ 中，半径为 $5$，弦 $AB = 6$，点 $C$ 是优弧 $AB$ 上一点，则 $\cos \angle ACB$ 的值为（  ）
+    options:
+      - key: A
+        content: $\frac{3}{5}$
+      - key: B
+        content: $\frac{4}{5}$
+      - key: C
+        content: $\frac{3}{4}$
+      - key: D
+        content: $\frac{2}{5}$
+    answer: B
+    explanation: 过 $A$ 作直径 $AD = 10$ 连 $BD$，则 $\angle ABD = 90^\circ$ 且 $\angle D = \angle C$！$BD = \sqrt{10^2 - 6^2} = 8$，故
+      $\cos C = \cos D = \frac{8}{10} = \frac{4}{5}$！

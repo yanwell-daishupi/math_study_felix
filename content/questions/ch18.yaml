@@ -1,0 +1,226 @@
+# 第 18 章：平行四边形（8b）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch18
+bookId: 8b
+chapterTitle: 平行四边形
+questions:
+  - id: q_ch18_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 中点四边形判定
+    source: 数理图鉴精选
+    legacyId: ch18-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 顺次连接任意一个对角线相等的四边形各边中点，所得的中点四边形一定是（  ）
+    options:
+      - key: A
+        content: 矩形
+      - key: B
+        content: 菱形
+      - key: C
+        content: 正方形
+      - key: D
+        content: 平行四边形
+    answer: B
+    explanation: 中位线定理得四边皆等于原对角线一半，对角线相等故四边相等，必为菱形！
+  - id: q_ch18_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 特殊四边形判定辨析
+    source: 数理图鉴精选
+    legacyId: ch18-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 下列命题中，是**真命题**的是（  ）
+    options:
+      - key: A
+        content: 对角线互相垂直的四边形是菱形
+      - key: B
+        content: 一组对边平行、另一组对边相等的四边形是平行四边形
+      - key: C
+        content: 对角线相等且互相平分的四边形是矩形
+      - key: D
+        content: 四个角相等的四边形是正方形
+    answer: C
+    explanation: A 反例是筝形，B 反例是等腰梯形，D 只是矩形；只有 C 正确。
+  - id: q_ch18_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 菱形面积与高
+    source: 数理图鉴精选
+    legacyId: ch18-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 菱形的两条对角线长分别为 $6$ 和 $8$，则这个菱形的高为（  ）
+    options:
+      - key: A
+        content: $5$
+      - key: B
+        content: $4.8$
+      - key: C
+        content: $2.4$
+      - key: D
+        content: $4$
+    answer: B
+    explanation: 边长 $= \sqrt{3^2 + 4^2} = 5$，面积 $S = \frac{1}{2} \times 6 \times 8 = 24$，故高 $= \frac{24}{5} = 4.8$。
+  - id: q_ch18_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 平行四边形角平分线分类
+    source: 数理图鉴精选
+    legacyId: ch18-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在平行四边形 $ABCD$ 中，$\angle A$ 的平分线将 $BC$ 分成 $3$ 和 $4$ 两部分，则该平行四边形的周长为（  ）
+    options:
+      - key: A
+        content: $20$
+      - key: B
+        content: $22$
+      - key: C
+        content: $20$ 或 $22$
+      - key: D
+        content: $14$ 或 $18$
+    answer: C
+    explanation: 角平分线+平行出等腰，$AB$ 等于靠近 $B$ 的那一段！当 $AB = 3$ 时周长 $= 2(3+7) = 20$；当 $AB = 4$ 时周长 $= 2(4+7) = 22$。
+  - id: q_ch18_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 正方形半角/十字架模型
+    source: 数理图鉴精选
+    legacyId: ch18-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在正方形 $ABCD$ 中，$E, F$ 分别在 $BC, CD$ 上且 $AE \perp BF$。若 $AE = 5$，则 $BF$ 的长为（  ）
+    options:
+      - key: A
+        content: $5$
+      - key: B
+        content: $5\sqrt{2}$
+      - key: C
+        content: $4$
+      - key: D
+        content: $\frac{5\sqrt{2}}{2}$
+    answer: A
+    explanation: 正方形“十字架模型”：由 ASA 易证 $\triangle ABE \cong \triangle BCF$，故垂直线段必相等，$BF = AE = 5$！
+  - id: q_ch18_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 直角斜边中线与矩形
+    source: 数理图鉴精选
+    legacyId: ch18-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在矩形 $ABCD$ 中，$AB = 6, BC = 8$，$P$ 是 $AD$ 上任意一点，$PE \perp AC$ 于 $E$，$PF \perp BD$ 于 $F$，则 $PE + PF$ 的值为（  ）
+    options:
+      - key: A
+        content: $4.8$
+      - key: B
+        content: $5$
+      - key: C
+        content: $4.2$
+      - key: D
+        content: 随 $P$ 位置变化
+    answer: A
+    explanation: 连接 $PO$（$O$ 为对角线交点），$OA = OD = 5$。由 $S_{\triangle AOD} = S_{\triangle AOP} + S_{\triangle DOP} =
+      \frac{1}{2} \times 5(PE + PF) = \frac{1}{4} S_{\text{矩形}} = 12$，得 $PE + PF = 4.8$！
+  - id: q_ch18_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 矩形对角线与等边
+    source: 数理图鉴分册验收
+    legacyId: 8b-07
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在矩形 $ABCD$ 中，对角线 $AC, BD$ 交于 $O$，$\angle AOB = 60^\circ, AB = 4$，则对角线 $AC$ 的长为（  ）
+    options:
+      - key: A
+        content: $4$
+      - key: B
+        content: $4\sqrt{3}$
+      - key: C
+        content: $8$
+      - key: D
+        content: $8\sqrt{3}$
+    answer: C
+    explanation: 矩形对角线相等且平分得 $OA = OB$，又 $\angle AOB = 60^\circ$ 知 $\triangle AOB$ 为等边三角形，故 $OA = 4 \Rightarrow AC = 8$。
+  - id: q_ch18_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 菱形动点最短和
+    source: 数理图鉴分册验收
+    legacyId: 8b-08
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 边长为 $4$ 的菱形 $ABCD$ 中，$\angle ABC = 60^\circ$，$E$ 是 $AB$ 中点，$P$ 是对角线 $BD$ 上一动点，则 $PA + PE$ 的最小值为（  ）
+    options:
+      - key: A
+        content: $2\sqrt{3}$
+      - key: B
+        content: $4$
+      - key: C
+        content: $2\sqrt{7}$
+      - key: D
+        content: $3\sqrt{3}$
+    answer: A
+    explanation: 菱形对角线 $BD$ 是对称轴，$A$ 与 $C$ 关于 $BD$ 对称，故 $PA + PE = PC + PE \ge CE$。等边 $\triangle ABC$ 中中线 $CE = 2\sqrt{3}$！
+  - id: q_ch18_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 中位线与斜边中线综合
+    source: 数理图鉴分册验收
+    legacyId: 8b-09
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，$D, E$ 分别是 $AB, AC$ 中点，点 $F$ 在 $DE$ 上且 $\angle AFB = 90^\circ$。若 $AB = 6, BC = 10$，则 $EF$
+      的长为（  ）
+    options:
+      - key: A
+        content: $2$
+      - key: B
+        content: $3$
+      - key: C
+        content: $4$
+      - key: D
+        content: $1.5$
+    answer: A
+    explanation: 中位线 $DE = \frac{1}{2}BC = 5$；在 $\text{Rt}\triangle AFB$ 中斜边中线 $DF = \frac{1}{2}AB = 3$，故 $EF = DE - DF = 5
+      - 3 = 2$！

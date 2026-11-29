@@ -1,0 +1,224 @@
+# 第 20 章：数据的分析（8b）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch20
+bookId: 8b
+chapterTitle: 数据的分析
+questions:
+  - id: q_ch20_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 方差线性变换
+    source: 数理图鉴精选
+    legacyId: ch20-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知一组数据 $x_1, x_2, x_3$ 的平均数是 $5$，方差是 $2$，则数据 $3x_1+1, 3x_2+1, 3x_3+1$ 的平均数和方差分别是（  ）
+    options:
+      - key: A
+        content: $16, 6$
+      - key: B
+        content: $16, 18$
+      - key: C
+        content: $15, 18$
+      - key: D
+        content: $16, 19$
+    answer: B
+    explanation: 平均数变为 $3 \times 5 + 1 = 16$；加 $1$ 不影响方差，乘 $3$ 使方差变为 $3^2 \times 2 = 18$。
+  - id: q_ch20_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 中位数必须先排序
+    source: 数理图鉴精选
+    legacyId: ch20-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 一组数据 $7, 3, 5, 9, 5, 8$ 的中位数和众数分别是（  ）
+    options:
+      - key: A
+        content: $7, 5$
+      - key: B
+        content: $6, 5$
+      - key: C
+        content: $5, 5$
+      - key: D
+        content: $6, 2$
+    answer: B
+    explanation: 排序：$3, 5, 5, 7, 8, 9$。中位数 $= \frac{5 + 7}{2} = 6$，众数是数据本身 $5$。
+  - id: q_ch20_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 方差稳定性决策
+    source: 数理图鉴精选
+    legacyId: ch20-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 甲、乙两名射击选手 $10$ 次射击的平均成绩都是 $9.2$ 环，方差分别为 $s_甲^2 = 0.15, s_乙^2 = 0.32$，若要选拔发挥更稳定的选手参赛，应选（  ）
+    options:
+      - key: A
+        content: 甲
+      - key: B
+        content: 乙
+      - key: C
+        content: 两人一样稳定
+      - key: D
+        content: 无法判断
+    answer: A
+    explanation: 平均成绩相同时，方差**越小**说明波动越小、发挥越稳定，因 $0.15 < 0.32$ 故选甲。
+  - id: q_ch20_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 含未知数中位数分类
+    source: 数理图鉴精选
+    legacyId: ch20-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 已知一组数据 $2, 3, 5, x$ 的中位数与平均数相等，则 $x$ 的可能取值有（  ）
+    options:
+      - key: A
+        content: $1$ 个
+      - key: B
+        content: $2$ 个
+      - key: C
+        content: $3$ 个
+      - key: D
+        content: $4$ 个
+    answer: C
+    explanation: 分三区间：① $x \le 2$，中位 $2.5$，均 $\frac{10+x}{4}=2.5 \Rightarrow x=0$；② $2 < x < 5$，中位
+      $\frac{3+x}{2}=\frac{10+x}{4} \Rightarrow x=4$；③ $x \ge 5$，中位 $4$，得 $x=6$。共 $3$ 个解！
+  - id: q_ch20_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 加权平均数与删添数据
+    source: 数理图鉴精选
+    legacyId: ch20-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 一组数据加上一个等于原平均数的新数据后，这组数据的方差将（  ）
+    options:
+      - key: A
+        content: 变大
+      - key: B
+        content: 变小
+      - key: C
+        content: 不变
+      - key: D
+        content: 无法确定
+    answer: B
+    explanation: 新数据的偏差平方为 $( \bar{x} - \bar{x} )^2 = 0$，分子不变而分母从 $n$ 增大到 $n + 1$，故方差变小（除非原方差为 $0$）！
+  - id: q_ch20_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 从方差公式反读信息
+    source: 数理图鉴精选
+    legacyId: ch20-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 某组数据的方差公式为 $s^2 = \frac{1}{8}[(x_1 - 5)^2 + (x_2 - 5)^2 + \dots + (x_8 - 5)^2]$，则这组数据的总和是（  ）
+    options:
+      - key: A
+        content: $5$
+      - key: B
+        content: $8$
+      - key: C
+        content: $40$
+      - key: D
+        content: $64$
+    answer: C
+    explanation: 从公式直接读出样本个数 $n = 8$，平均数 $\bar{x} = 5$，故总和 $= 8 \times 5 = 40$！
+  - id: q_ch20_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 加权平均数计算
+    source: 数理图鉴分册验收
+    legacyId: 8b-13
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 某校招聘教师，笔试占 $40\%$、面试占 $60\%$。小明笔试 $85$ 分、面试 $90$ 分，则他的综合成绩为（  ）
+    options:
+      - key: A
+        content: $87.5$ 分
+      - key: B
+        content: $88$ 分
+      - key: C
+        content: $87$ 分
+      - key: D
+        content: $88.5$ 分
+    answer: B
+    explanation: 加权平均 $= 85 \times 40\% + 90 \times 60\% = 34 + 54 = 88$ 分。
+  - id: q_ch20_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 去掉极值后统计量变化
+    source: 数理图鉴分册验收
+    legacyId: 8b-14
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $7$ 名评委打分（分数互不相同）中，去掉一个最高分和一个最低分后，剩下的 $5$ 个分数与原 $7$ 个分数相比，**一定不变**的统计量是（  ）
+    options:
+      - key: A
+        content: 平均数
+      - key: B
+        content: 方差
+      - key: C
+        content: 中位数
+      - key: D
+        content: 众数
+    answer: C
+    explanation: 从小到大排好序后，首尾各删一个，正中间那个数的位置纹丝不动，因此中位数一定不变！
+  - id: q_ch20_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 由唯一众数与中位数推原数
+    source: 数理图鉴分册验收
+    legacyId: 8b-15
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 五个正整数的唯一众数是 $8$，中位数是 $7$，则这五个正整数之和的最大值是（  ）
+    options:
+      - key: A
+        content: $32$
+      - key: B
+        content: $33$
+      - key: C
+        content: $34$
+      - key: D
+        content: $35$
+    answer: C
+    explanation: 排序设为 $a \le b \le 7 \le 8 \le 8$。为使和最大且 $8$ 为唯一众数，$a, b$ 不能相等且小于 $7$，最大取 $5, 6$，故最大和 $= 5 + 6 + 7 + 8 + 8 = 34$！

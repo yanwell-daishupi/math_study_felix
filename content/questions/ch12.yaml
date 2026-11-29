@@ -1,0 +1,228 @@
+# 第 12 章：全等三角形（8a）
+# 维护规范见 content/README.md；编辑后请运行 npm run qb:validate
+
+chapterId: ch12
+bookId: 8a
+chapterTitle: 全等三角形
+questions:
+  - id: q_ch12_0001
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - SSA反例识别
+    source: 数理图鉴精选
+    legacyId: ch12-quiz-1
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 下列条件中，**不能**判定 $\triangle ABC \cong \triangle DEF$ 的是（  ）
+    options:
+      - key: A
+        content: $AB=DE, BC=EF, AC=DF$
+      - key: B
+        content: $AB=DE, \angle B=\angle E, BC=EF$
+      - key: C
+        content: $AB=DE, AC=DF, \angle B=\angle E$
+      - key: D
+        content: $\angle A=\angle D, \angle B=\angle E, BC=EF$
+    answer: C
+    explanation: 选项 C 为“边边角 (SSA)”，$\angle B$ 不是夹角，不能判定全等。
+  - id: q_ch12_0002
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - 角平分线距离性质
+    source: 数理图鉴精选
+    legacyId: ch12-quiz-2
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\text{Rt}\triangle ABC$ 中，$\angle C = 90^\circ$，$AD$ 平分 $\angle BAC$ 交 $BC$ 于 $D$。若 $CD = 3, AB = 10$，则
+      $\triangle ABD$ 的面积是（  ）
+    options:
+      - key: A
+        content: $15$
+      - key: B
+        content: $30$
+      - key: C
+        content: $20$
+      - key: D
+        content: $12$
+    answer: A
+    explanation: 由角平分线性质，点 $D$ 到 $AB$ 的距离等于 $CD = 3$，故 $S_{\triangle ABD} = \frac{1}{2} \times 10 \times 3 = 15$。
+  - id: q_ch12_0003
+    type: single_choice
+    difficulty: 3
+    usage:
+      - chapter_quiz
+    tags:
+      - HL直角全等判定
+    source: 数理图鉴精选
+    legacyId: ch12-quiz-3
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\text{Rt}\triangle ABC$ 和 $\text{Rt}\triangle DEF$ 中，$\angle C = \angle F = 90^\circ$，添加下列哪个条件仍**不能**证全等？（  ）
+    options:
+      - key: A
+        content: $AB=DE, AC=DF$
+      - key: B
+        content: $AC=DF, BC=EF$
+      - key: C
+        content: $\angle A=\angle D, \angle B=\angle E$
+      - key: D
+        content: $\angle A=\angle D, AB=DE$
+    answer: C
+    explanation: 选项 C 相当于 AAA（三个角相等），只能说明相似，不能证全等！
+  - id: q_ch12_0004
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 倍长中线求范围
+    source: 数理图鉴精选
+    legacyId: ch12-quiz-4
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，$AB = 6, AC = 8$，$AD$ 是 $BC$ 边上的中线，则中线 $AD$ 的取值范围是（  ）
+    options:
+      - key: A
+        content: $2 < AD < 14$
+      - key: B
+        content: $1 < AD < 7$
+      - key: C
+        content: $2 < AD < 8$
+      - key: D
+        content: $3 < AD < 7$
+    answer: B
+    explanation: 倍长中线 $AD$ 至 $E$ 使 $DE = AD$，由 SAS 证 $\triangle ACD \cong \triangle EBD$，在 $\triangle ABE$ 中 $8 - 6 < 2AD <
+      8 + 6$，得 $1 < AD < 7$！
+  - id: q_ch12_0005
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 一线三垂直K字全等
+    source: 数理图鉴精选
+    legacyId: ch12-quiz-5
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在平面直角坐标系中，等腰直角 $\triangle ABC$ 的直角顶点 $C(0, 2)$ 在 $y$ 轴上，顶点 $A(-3, 0)$ 在 $x$ 轴上，且 $B$ 在第一象限，则点 $B$ 的坐标是（  ）
+    options:
+      - key: A
+        content: $(2, 3)$
+      - key: B
+        content: $(2, 5)$
+      - key: C
+        content: $(3, 5)$
+      - key: D
+        content: $(5, 2)$
+    answer: B
+    explanation: 过 $B$ 作 $BD \perp y$ 轴于 $D$，由“一线三垂直”得 $\triangle AOC \cong \triangle CDB$，故 $BD = OC = 2, CD = OA = 3$，于是
+      $OD = 2 + 3 = 5$，即 $B(2, 5)$！
+  - id: q_ch12_0006
+    type: single_choice
+    difficulty: 4
+    usage:
+      - chapter_quiz
+    tags:
+      - 角平分线+平行出等腰
+    source: 数理图鉴精选
+    legacyId: ch12-quiz-6
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，$BO, CO$ 分别平分 $\angle ABC, \angle ACB$，过 $O$ 作 $DE \parallel BC$ 交 $AB, AC$ 于 $D, E$。若 $AB =
+      9, AC = 7$，则 $\triangle ADE$ 的周长是（  ）
+    options:
+      - key: A
+        content: $14$
+      - key: B
+        content: $16$
+      - key: C
+        content: $18$
+      - key: D
+        content: $12$
+    answer: B
+    explanation: 由“角平分线+平行出等腰”得 $BD = OD, CE = OE$，故 $C_{\triangle ADE} = AD + OD + OE + AE = AB + AC = 9 + 7 = 16$！
+  - id: q_ch12_0007
+    type: single_choice
+    difficulty: 3
+    usage:
+      - book_exam
+    tags:
+      - 全等三角形判定组合
+    source: 数理图鉴分册验收
+    legacyId: 8a-04
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 和 $\triangle DEF$ 中，已知 $AB = DE, \angle A = \angle D$，若添加下列条件之一仍**无法**判定两三角形全等的是（  ）
+    options:
+      - key: A
+        content: $AC = DF$
+      - key: B
+        content: $\angle B = \angle E$
+      - key: C
+        content: $\angle C = \angle F$
+      - key: D
+        content: $BC = EF$
+    answer: D
+    explanation: 添加 $BC = EF$ 构成“边边角 (SSA)”，不能判定全等！其余依次为 SAS、ASA、AAS。
+  - id: q_ch12_0008
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 角平分线与内心距离
+    source: 数理图鉴分册验收
+    legacyId: 8a-05
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: $\triangle ABC$ 的周长为 $24$，面积为 $36$，点 $O$ 是三个内角平分线的交点，则点 $O$ 到三边的距离是（  ）
+    options:
+      - key: A
+        content: $1.5$
+      - key: B
+        content: $3$
+      - key: C
+        content: $4$
+      - key: D
+        content: $6$
+    answer: B
+    explanation: 内心到三边距离相等设为 $r$，由面积和 $S = \frac{1}{2} \cdot C \cdot r$ 得 $36 = 12r \Rightarrow r = 3$！
+  - id: q_ch12_0009
+    type: single_choice
+    difficulty: 4
+    usage:
+      - book_exam
+    tags:
+      - 截长补短全等结论
+    source: 数理图鉴分册验收
+    legacyId: 8a-06
+    status: published
+    version: 1
+    updatedAt: 2026-11-29
+    stem: 在 $\triangle ABC$ 中，$\angle B = 2\angle C$，$AD$ 平分 $\angle BAC$ 交 $BC$ 于 $D$。若 $AB = 5, BD = 3$，则 $AC$ 的长为（  ）
+    options:
+      - key: A
+        content: $7$
+      - key: B
+        content: $8$
+      - key: C
+        content: $9$
+      - key: D
+        content: $10$
+    answer: B
+    explanation: 在 $AC$ 上截取 $AE = AB = 5$，由 SAS 得 $\triangle ABD \cong \triangle AED$，故 $DE = BD = 3, \angle AED = \angle B
+      = 2\angle C$，外角得 $\angle EDC = \angle C \Rightarrow CE = DE = 3$，故 $AC = 5 + 3 = 8$！
